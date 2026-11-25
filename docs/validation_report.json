@@ -1,0 +1,474 @@
+{
+  "status": "PASS",
+  "n_passed": 85,
+  "n_failed": 0,
+  "checks": [
+    {
+      "check": "file non-empty: observed",
+      "passed": true,
+      "detail": "rows=4963"
+    },
+    {
+      "check": "file non-empty: annual",
+      "passed": true,
+      "detail": "rows=74580"
+    },
+    {
+      "check": "file non-empty: prior",
+      "passed": true,
+      "detail": "rows=5050"
+    },
+    {
+      "check": "file non-empty: subset",
+      "passed": true,
+      "detail": "rows=10183"
+    },
+    {
+      "check": "file non-empty: capacity",
+      "passed": true,
+      "detail": "rows=2916"
+    },
+    {
+      "check": "file non-empty: forecast",
+      "passed": true,
+      "detail": "rows=341"
+    },
+    {
+      "check": "file non-empty: flows",
+      "passed": true,
+      "detail": "rows=55550"
+    },
+    {
+      "check": "file non-empty: validation",
+      "passed": true,
+      "detail": "rows=31"
+    },
+    {
+      "check": "file non-empty: params",
+      "passed": true,
+      "detail": "rows=31"
+    },
+    {
+      "check": "file non-empty: components",
+      "passed": true,
+      "detail": "rows=36"
+    },
+    {
+      "check": "file non-empty: curves",
+      "passed": true,
+      "detail": "rows=1116"
+    },
+    {
+      "check": "file non-empty: metadata",
+      "passed": true,
+      "detail": "rows=238"
+    },
+    {
+      "check": "file non-empty: synthetic",
+      "passed": true,
+      "detail": "rows=140"
+    },
+    {
+      "check": "unique keys: observed",
+      "passed": true,
+      "detail": "year, hs4, exporter, importer"
+    },
+    {
+      "check": "finite nonnegative observed.flow_kt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "HS7204 only: observed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no self trade: observed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique keys: annual",
+      "passed": true,
+      "detail": "year, hs4, exporter, importer"
+    },
+    {
+      "check": "finite nonnegative annual.flow_kt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "HS7204 only: annual",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no self trade: annual",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique keys: prior",
+      "passed": true,
+      "detail": "start_year, end_year, hs4, exporter, importer"
+    },
+    {
+      "check": "finite nonnegative prior.mean_annual_flow_kt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "HS7204 only: prior",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no self trade: prior",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique keys: subset",
+      "passed": true,
+      "detail": "year, hs4, exporter, importer"
+    },
+    {
+      "check": "finite nonnegative subset.flow_kt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "HS7204 only: subset",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no self trade: subset",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique keys: flows",
+      "passed": true,
+      "detail": "year, hs4, exporter, importer"
+    },
+    {
+      "check": "finite nonnegative flows.flow_kt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "HS7204 only: flows",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no self trade: flows",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "observed exact snapshots",
+      "passed": true,
+      "detail": "[np.int64(2000), np.int64(2024)]"
+    },
+    {
+      "check": "BACI complete 25 observed years",
+      "passed": true,
+      "detail": "[np.int64(2000), np.int64(2001), np.int64(2002), np.int64(2003), np.int64(2004), np.int64(2005), np.int64(2006), np.int64(2007), np.int64(2008), np.int64(2009), np.int64(2010), np.int64(2011), np.int64(2012), np.int64(2013), np.int64(2014), np.int64(2015), np.int64(2016), np.int64(2017), np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024)]"
+    },
+    {
+      "check": "annual observed BACI labels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "annual positive directed flow volumes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "two old BACI snapshots exactly match full annual dataset",
+      "passed": true,
+      "detail": "annual_rows=4963,snapshot_rows=4963"
+    },
+    {
+      "check": "BACI 25-year annual dataset has 74580 directed records",
+      "passed": true,
+      "detail": "rows=74580"
+    },
+    {
+      "check": "historical prior mean window",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "validation-support observed years",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "BACI observed labelled correctly",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "BACI five-year mean labelled correctly",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "BACI subset labelled correctly",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique keys: capacity",
+      "passed": true,
+      "detail": "country, year"
+    },
+    {
+      "check": "capacity years 2000-2030",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "nonmissing capacity values nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "capacity missingness consistent across EAF/BOF/total",
+      "passed": true,
+      "detail": "missing_rows=312"
+    },
+    {
+      "check": "EAF+BOF=total capacity",
+      "passed": true,
+      "detail": "max_abs_kt=0"
+    },
+    {
+      "check": "capacity countries 97",
+      "passed": true,
+      "detail": "count=97"
+    },
+    {
+      "check": "capacity includes projected horizon",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique keys: forecasts",
+      "passed": true,
+      "detail": "country, year"
+    },
+    {
+      "check": "unique keys: validation",
+      "passed": true,
+      "detail": "country"
+    },
+    {
+      "check": "forecast years 2025-2035",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "31 countries forecast each year",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "forecast supply and use nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "forecast gap = use - generation",
+      "passed": true,
+      "detail": "max_abs_kt=7e-07"
+    },
+    {
+      "check": "no anchored Worldsteel predictor or historical observed field in forecast",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "validation 31 country rows",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "2020-2024 validation window",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "24-country 20%+20% primary selection",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "selection flag matches metrics",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no latest historical G observation in validation file",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique keys: projected trade",
+      "passed": true,
+      "detail": "year, hs4, exporter, importer"
+    },
+    {
+      "check": "future trade years 2025-2035",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "trade method partial24",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "foreign Cu estimate fields omitted",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "trade net imports balance 24 modeled gaps",
+      "passed": true,
+      "detail": "max_abs_kt=3.70622001e-06"
+    },
+    {
+      "check": "same named trade partners for each forecast year",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique keys: scrap parameters",
+      "passed": true,
+      "detail": "country"
+    },
+    {
+      "check": "unique keys: kernel components",
+      "passed": true,
+      "detail": "country, effective_mode"
+    },
+    {
+      "check": "unique keys: release curves",
+      "passed": true,
+      "detail": "country, lag"
+    },
+    {
+      "check": "31 modeled countries have fitted parameters",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "release curves cover 0-35 lags",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "kernel weights sum to fitted beta",
+      "passed": true,
+      "detail": "max_abs=6.79e-13"
+    },
+    {
+      "check": "effective mode coefficients sum to beta",
+      "passed": true,
+      "detail": "max_abs=1e-12"
+    },
+    {
+      "check": "country calibration fitted through 2024",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique keys: metadata",
+      "passed": true,
+      "detail": "country"
+    },
+    {
+      "check": "unique keys: synthetic input",
+      "passed": true,
+      "detail": "country, year"
+    },
+    {
+      "check": "metadata includes all active countries",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "annual BACI metadata flag is accurate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "synthetic example clearly marked",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "synthetic years include lags",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no restricted raw binary data shipped",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "no copied source annual steel/scrap tables shipped",
+      "passed": true,
+      "detail": "[]"
+    }
+  ],
+  "warnings": [
+    "Frozen BACI 2020-2024 model trade prior and validation-support subset differ from the supplied full annual extract. See docs/BACI_RECONCILIATION.md; do not treat them as equivalent vintages.",
+    "Capacity absent for 312 country-years, including earlier years for some countries; left blank, not zero"
+  ],
+  "highlights": {
+    "observed_BACI_years": [
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "annual_BACI_records": 74580,
+    "frozen_trade_prior_distinct_from_new_annual_extract": true,
+    "BACI_validation_subset_not_global": true,
+    "GEM_countries": 97,
+    "forecast_countries": 31,
+    "validated_countries": 24,
+    "future_trade_pairs_rows": 55550,
+    "max_trade_balance_error_kt": 3.7062200135551393e-06,
+    "max_kernel_beta_error": 6.790124018607457e-13
+  }
+}

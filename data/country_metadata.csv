@@ -1,0 +1,239 @@
+country,continent,has_observed_BACI_2000_or_2024,has_GEM_capacity_panel,has_model_forecast,in_24_country_publication_domain,has_annual_BACI_records_2000_2024
+Afghanistan,,True,False,False,False,True
+Albania,Europe,True,True,False,False,True
+Algeria,Africa,True,True,False,False,True
+American Samoa,,True,False,False,False,True
+Andorra,,True,False,False,False,True
+Angola,Africa,True,True,False,False,True
+Anguilla,,True,False,False,False,True
+Antigua and Barbuda,,True,False,False,False,True
+Argentina,South America,True,True,False,False,True
+Armenia,,True,False,False,False,True
+Aruba,,True,False,False,False,True
+Australia,Oceania,True,True,False,False,True
+Austria,Europe,True,True,True,True,True
+Azerbaijan,Asia,True,True,False,False,True
+Bahamas,,True,False,False,False,True
+Bahrain,Asia,True,True,False,False,True
+Bangladesh,Asia,True,True,False,False,True
+Barbados,,True,False,False,False,True
+Belarus,Europe,True,True,False,False,True
+Belgium,Europe,True,True,False,False,True
+Belgium-Luxembourg,Other,False,True,False,False,False
+Belize,,True,False,False,False,True
+Benin,,True,False,False,False,True
+Bermuda,,True,False,False,False,True
+Bhutan,,True,False,False,False,True
+Bolivia,South America,False,True,False,False,False
+Bolivia (Plurinational State of),,True,False,False,False,True
+Bonaire,,True,False,False,False,True
+Bosnia Herzegovina,,True,False,False,False,True
+Bosnia and Herzegovina,Europe,False,True,False,False,False
+Botswana,,True,False,False,False,True
+Br. Indian Ocean Terr.,,True,False,False,False,True
+Br. Virgin Isds,,True,False,False,False,True
+Brazil,South America,True,True,True,True,True
+Brunei Darussalam,,True,False,False,False,True
+Bulgaria,Europe,True,True,False,False,True
+Burkina Faso,,True,False,False,False,True
+Burundi,,True,False,False,False,True
+Cabo Verde,,True,False,False,False,True
+Cambodia,,True,False,False,False,True
+Cameroon,Other,True,True,False,False,True
+Canada,North America,True,True,True,True,True
+Cayman Isds,,True,False,False,False,True
+Central African Rep.,,True,False,False,False,True
+Chad,,False,False,False,False,True
+Chile,South America,True,True,False,False,True
+China,Asia,True,True,True,True,True
+"China, Hong Kong SAR",,True,False,False,False,True
+"China, Macao SAR",,True,False,False,False,True
+Christmas Isds,,True,False,False,False,True
+Cocos Isds,,True,False,False,False,True
+Colombia,South America,True,True,False,False,True
+Comoros,,True,False,False,False,True
+Congo,,True,False,False,False,True
+Cook Isds,,True,False,False,False,True
+Costa Rica,,True,False,False,False,True
+Croatia,Europe,True,True,False,False,True
+Cuba,,True,False,False,False,True
+Curaçao,,True,False,False,False,True
+Cyprus,Asia,True,True,False,False,True
+Czech Republic,Europe,False,True,True,True,False
+Czechia,,True,False,False,False,True
+Côte d'Ivoire,,True,False,False,False,True
+Dem. People's Rep. of Korea,,True,False,False,False,True
+Dem. Rep. of the Congo,,True,False,False,False,True
+Denmark,Europe,True,True,False,False,True
+Djibouti,,True,False,False,False,True
+Dominica,,True,False,False,False,True
+Dominican Rep.,,True,False,False,False,True
+Ecuador,South America,True,True,False,False,True
+Egypt,Africa,True,True,False,False,True
+El Salvador,,True,False,False,False,True
+Equatorial Guinea,,True,False,False,False,True
+Eritrea,,False,False,False,False,True
+Estonia,Europe,True,True,False,False,True
+Eswatini,,True,False,False,False,True
+Ethiopia,Africa,True,True,False,False,True
+FS Micronesia,,False,False,False,False,True
+Falkland Isds (Malvinas),,True,False,False,False,True
+Fiji,,True,False,False,False,True
+Finland,Europe,True,True,True,False,True
+Fr. South Antarctic Terr.,,True,False,False,False,True
+France,Europe,True,True,True,True,True
+French Polynesia,,True,False,False,False,True
+Gabon,,True,False,False,False,True
+Gambia,,True,False,False,False,True
+Georgia,,True,False,False,False,True
+Germany,Europe,True,True,True,True,True
+Ghana,Africa,True,True,False,False,True
+Gibraltar,,True,False,False,False,True
+Greece,Europe,True,True,False,False,True
+Greenland,,True,False,False,False,True
+Grenada,,True,False,False,False,True
+Guam,,True,False,False,False,True
+Guatemala,North America,True,True,False,False,True
+Guinea,,True,False,False,False,True
+Guinea-Bissau,,True,False,False,False,True
+Guyana,,True,False,False,False,True
+Haiti,,True,False,False,False,True
+Honduras,,True,False,False,False,True
+Hungary,Europe,True,True,True,False,True
+Iceland,,True,False,False,False,True
+India,Asia,True,True,True,True,True
+Indonesia,Asia,True,True,False,False,True
+Iran,Asia,True,True,False,False,True
+Iraq,Asia,True,True,False,False,True
+Ireland,Europe,True,True,False,False,True
+Israel,,True,False,False,False,True
+Italy,Europe,True,True,True,True,True
+Jamaica,,True,False,False,False,True
+Japan,Asia,True,True,True,True,True
+Jordan,,True,False,False,False,True
+Kazakhstan,Asia,True,True,False,False,True
+Kenya,Africa,True,True,False,False,True
+Kiribati,,True,False,False,False,True
+Kuwait,Asia,True,True,False,False,True
+Kyrgyzstan,,True,False,False,False,True
+Lao People's Dem. Rep.,,True,False,False,False,True
+Latvia,Europe,True,True,False,False,True
+Lebanon,,True,False,False,False,True
+Lesotho,,True,False,False,False,True
+Liberia,,True,False,False,False,True
+Libya,Africa,True,True,False,False,True
+Lithuania,Europe,True,True,False,False,True
+Luxembourg,Europe,True,True,False,False,True
+Madagascar,,True,False,False,False,True
+Malawi,,True,False,False,False,True
+Malaysia,Asia,True,True,False,False,True
+Maldives,,True,False,False,False,True
+Mali,,True,False,False,False,True
+Malta,Europe,True,True,False,False,True
+Marshall Isds,,True,False,False,False,True
+Mauritania,,True,False,False,False,True
+Mauritius,,True,False,False,False,True
+Mayotte (Overseas France),,True,False,False,False,True
+Mexico,North America,True,True,True,True,True
+Moldova,Europe,False,True,False,False,False
+Mongolia,,True,False,False,False,True
+Montenegro,,True,False,False,False,True
+Montserrat,,True,False,False,False,True
+Morocco,Africa,True,True,False,False,True
+Mozambique,Other,True,True,False,False,True
+Myanmar,Other,True,True,False,False,True
+N. Mariana Isds,,True,False,False,False,True
+Namibia,,True,False,False,False,True
+Nauru,,False,False,False,False,True
+Nepal,,True,False,False,False,True
+Netherlands,Europe,True,True,True,True,True
+Netherlands Antilles (...2010),,True,False,False,False,True
+New Caledonia,,True,False,False,False,True
+New Zealand,Oceania,True,True,False,False,True
+Nicaragua,,True,False,False,False,True
+Niger,,True,False,False,False,True
+Nigeria,Africa,True,True,False,False,True
+Niue,,False,False,False,False,True
+Norfolk Isds,,True,False,False,False,True
+North Korea,Asia,False,True,False,False,False
+North Macedonia,Europe,True,True,False,False,True
+Norway,Europe,True,True,True,True,True
+Oman,Asia,True,True,False,False,True
+"Other Asia, nes",,True,False,False,False,True
+Pakistan,Asia,True,True,False,False,True
+Palau,,True,False,False,False,True
+Panama,,True,False,False,False,True
+Papua New Guinea,,True,False,False,False,True
+Paraguay,,True,False,False,False,True
+Peru,South America,True,True,False,False,True
+Philippines,Asia,True,True,False,False,True
+Pitcairn,,False,False,False,False,True
+Poland,Europe,True,True,True,True,True
+Portugal,Europe,True,True,True,True,True
+Qatar,Asia,True,True,False,False,True
+Rep. of Moldova,,True,False,False,False,True
+Romania,Europe,True,True,True,False,True
+Russia,Europe,True,True,True,False,True
+Rwanda,,True,False,False,False,True
+Saint Barthélemy,,False,False,False,False,True
+Saint Helena,,False,False,False,False,True
+Saint Kitts and Nevis,,True,False,False,False,True
+Saint Lucia,,True,False,False,False,True
+Saint Maarten,,True,False,False,False,True
+Saint Pierre and Miquelon,,True,False,False,False,True
+Saint Vincent and the Grenadines,,True,False,False,False,True
+Samoa,,True,False,False,False,True
+San Marino,,True,False,False,False,True
+Sao Tome and Principe,,True,False,False,False,True
+Saudi Arabia,Asia,True,True,False,False,True
+Senegal,,True,False,False,False,True
+Serbia,Europe,True,True,False,False,True
+Serbia and Montenegro (...2005),,True,False,False,False,True
+Seychelles,,True,False,False,False,True
+Sierra Leone,,True,False,False,False,True
+Singapore,Asia,True,True,False,False,True
+Slovakia,Europe,True,True,True,False,True
+Slovenia,Europe,True,True,True,False,True
+Solomon Isds,,True,False,False,False,True
+Somalia,,True,False,False,False,True
+South Africa,Africa,True,True,True,True,True
+South Korea,Asia,True,True,True,True,True
+South Sudan,,True,False,False,False,True
+Spain,Europe,True,True,True,True,True
+Sri Lanka,,True,False,False,False,True
+State of Palestine,,False,False,False,False,True
+Sudan,,True,False,False,False,True
+Sudan (...2011),,True,False,False,False,True
+Suriname,,True,False,False,False,True
+Sweden,Europe,True,True,True,True,True
+Switzerland,Europe,True,True,True,True,True
+Syria,Other,True,True,False,False,True
+Taiwan,Asia,False,True,False,False,False
+Tajikistan,,True,False,False,False,True
+Tanzania,Africa,False,True,False,False,False
+Thailand,Asia,True,True,True,True,True
+Timor-Leste,,True,False,False,False,True
+Togo,,True,False,False,False,True
+Tokelau,,True,False,False,False,True
+Tonga,,True,False,False,False,True
+Trinidad and Tobago,,True,False,False,False,True
+Tunisia,Africa,True,True,False,False,True
+Turkmenistan,,True,False,False,False,True
+Turks and Caicos Isds,,True,False,False,False,True
+Tuvalu,,True,False,False,False,True
+Türkiye,Europe,True,True,True,True,True
+Uganda,Other,True,True,False,False,True
+Ukraine,Europe,True,True,True,False,True
+United Arab Emirates,Asia,True,True,False,False,True
+United Kingdom,Europe,True,True,True,True,True
+United Rep. of Tanzania,,True,False,False,False,True
+United States,North America,True,True,True,True,True
+Uruguay,,True,False,False,False,True
+Uzbekistan,Asia,True,True,False,False,True
+Vanuatu,,True,False,False,False,True
+Venezuela,South America,True,True,False,False,True
+Vietnam,Asia,True,True,False,False,True
+Wallis and Futuna Isds,,False,False,False,False,True
+Yemen,,True,False,False,False,True
+Zambia,,True,False,False,False,True
+Zimbabwe,Africa,True,True,False,False,True

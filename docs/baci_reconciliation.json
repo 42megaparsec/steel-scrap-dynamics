@@ -1,0 +1,52 @@
+{
+  "annual_n_rows": 74580,
+  "annual_years": [
+    2000,
+    2024
+  ],
+  "year_count": 25,
+  "snapshot_rows_exact_match": 4963,
+  "prior_original_pairs": 5050,
+  "annual_derived_mean_pairs": 5248,
+  "pairs_in_both": 4947,
+  "pairs_only_in_original_prior": 103,
+  "pairs_only_in_annual_derived": 301,
+  "common_pair_numeric_disagreements_over_1e_6_kt": 2116,
+  "maximum_common_pair_abs_difference_kt": 307.8697080000002,
+  "model_prior_total_kt_per_year": 105161.289669,
+  "annual_derived_2020_2024_mean_total_kt_per_year": 107635.0954432,
+  "total_difference_kt_per_year": 2473.8057741999946,
+  "subset_annual_comparison_by_year": {
+    "2020": {
+      "compared": 2061,
+      "missing_in_annual": 66,
+      "mismatched_gt_1e6_kt": 0,
+      "max_abs_diff_kt": 0
+    },
+    "2021": {
+      "compared": 2096,
+      "missing_in_annual": 61,
+      "mismatched_gt_1e6_kt": 954,
+      "max_abs_diff_kt": 632.4011479999999
+    },
+    "2022": {
+      "compared": 2075,
+      "missing_in_annual": 64,
+      "mismatched_gt_1e6_kt": 986,
+      "max_abs_diff_kt": 692.2293450000002
+    },
+    "2023": {
+      "compared": 1972,
+      "missing_in_annual": 68,
+      "mismatched_gt_1e6_kt": 957,
+      "max_abs_diff_kt": 431.2018240000002
+    },
+    "2024": {
+      "compared": 1979,
+      "missing_in_annual": 60,
+      "mismatched_gt_1e6_kt": 808,
+      "max_abs_diff_kt": 135.62606899999997
+    }
+  },
+  "interpretation": "Observed snapshots agree exactly. Frozen model prior and earlier validation subset are not numerically interchangeable with newly supplied annual BACI CSV. Exact cause and original BACI vintage are not established."
+}

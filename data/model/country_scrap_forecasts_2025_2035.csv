@@ -1,0 +1,342 @@
+country,year,scrap_generation_forecast_kt,scrap_use_requirement_forecast_kt,domestic_scrap_gap_forecast_kt,effective_recovery_rate,production_method,tsu_method
+Austria,2025,2495.41518884,2298.1459568,-197.269232032,0.142799572698,capacity_delta_anchored,tsu_anchored_q_response
+Austria,2026,2501.47379639,2298.1459568,-203.327839581,0.142799572698,capacity_delta_anchored,tsu_anchored_q_response
+Austria,2027,2346.5334405,3642.81726128,1296.28382078,0.142799572698,capacity_delta_anchored,tsu_anchored_q_response
+Austria,2028,2348.86778068,3642.81726128,1293.9494806,0.142799572698,capacity_delta_anchored,tsu_anchored_q_response
+Austria,2029,2377.12794407,3642.81726128,1265.68931721,0.142799572698,capacity_delta_anchored,tsu_anchored_q_response
+Austria,2030,2351.30860327,3642.81726128,1291.508658,0.142799572698,capacity_delta_anchored,tsu_anchored_q_response
+Austria,2031,2313.59951013,3642.81726128,1329.21775115,0.142799572698,capacity_delta_anchored,tsu_anchored_q_response
+Austria,2032,2351.31902663,3642.81726128,1291.49823464,0.142799572698,capacity_delta_anchored,tsu_anchored_q_response
+Austria,2033,2365.17766775,3642.81726128,1277.63959353,0.142799572698,capacity_delta_anchored,tsu_anchored_q_response
+Austria,2034,2366.15327351,3642.81726128,1276.66398777,0.142799572698,capacity_delta_anchored,tsu_anchored_q_response
+Austria,2035,2387.52266272,3642.81726128,1255.29459856,0.142799572698,capacity_delta_anchored,tsu_anchored_q_response
+Brazil,2025,16886.6367249,15675.5044984,-1211.13222646,0.615199721297,capacity_delta_anchored,tsu_anchored_q_response
+Brazil,2026,17252.1846996,16234.6133846,-1017.57131504,0.615199721297,capacity_delta_anchored,tsu_anchored_q_response
+Brazil,2027,17586.0959292,16342.9771804,-1243.11874878,0.615199721297,capacity_delta_anchored,tsu_anchored_q_response
+Brazil,2028,17871.0612051,16342.9771804,-1528.08402473,0.615199721297,capacity_delta_anchored,tsu_anchored_q_response
+Brazil,2029,18101.985973,16342.9771804,-1759.00879258,0.615199721297,capacity_delta_anchored,tsu_anchored_q_response
+Brazil,2030,18291.7590034,16342.9771804,-1948.78182301,0.615199721297,capacity_delta_anchored,tsu_anchored_q_response
+Brazil,2031,18452.3999538,16342.9771804,-2109.42277344,0.615199721297,capacity_delta_anchored,tsu_anchored_q_response
+Brazil,2032,18588.8577392,16342.9771804,-2245.8805588,0.615199721297,capacity_delta_anchored,tsu_anchored_q_response
+Brazil,2033,18704.0666062,16342.9771804,-2361.08942583,0.615199721297,capacity_delta_anchored,tsu_anchored_q_response
+Brazil,2034,18806.2202461,16342.9771804,-2463.24306576,0.615199721297,capacity_delta_anchored,tsu_anchored_q_response
+Brazil,2035,18897.160318,16342.9771804,-2554.18313767,0.615199721297,capacity_delta_anchored,tsu_anchored_q_response
+Canada,2025,10884.8318319,7654.59528208,-3230.23654981,0.271059394907,capacity_delta_anchored,tsu_anchored_q_response
+Canada,2026,10610.2938445,8458.19347217,-2152.10037228,0.271059394907,capacity_delta_anchored,tsu_anchored_q_response
+Canada,2027,10571.4146128,8458.19347217,-2113.22114062,0.271059394907,capacity_delta_anchored,tsu_anchored_q_response
+Canada,2028,11464.7911111,10280.2950297,-1184.49608138,0.271059394907,capacity_delta_anchored,tsu_anchored_q_response
+Canada,2029,11695.1171204,10280.2950297,-1414.82209069,0.271059394907,capacity_delta_anchored,tsu_anchored_q_response
+Canada,2030,10974.8180231,9841.77239368,-1133.04562947,0.271059394907,capacity_delta_anchored,tsu_anchored_q_response
+Canada,2031,10827.0564337,9841.77239368,-985.284040058,0.271059394907,capacity_delta_anchored,tsu_anchored_q_response
+Canada,2032,10773.6125781,9841.77239368,-931.840184438,0.271059394907,capacity_delta_anchored,tsu_anchored_q_response
+Canada,2033,10747.1307008,9841.77239368,-905.358307117,0.271059394907,capacity_delta_anchored,tsu_anchored_q_response
+Canada,2034,10732.1617047,9841.77239368,-890.389311044,0.271059394907,capacity_delta_anchored,tsu_anchored_q_response
+Canada,2035,10722.9304633,9841.77239368,-881.158069657,0.271059394907,capacity_delta_anchored,tsu_anchored_q_response
+China,2025,303660.460821,285457.117784,-18203.3430368,0.350481902018,capacity_delta_anchored,tsu_anchored_q_response
+China,2026,326316.902465,287628.931445,-38687.9710195,0.350481902018,capacity_delta_anchored,tsu_anchored_q_response
+China,2027,333269.467002,287906.624792,-45362.8422107,0.350481902018,capacity_delta_anchored,tsu_anchored_q_response
+China,2028,325494.784434,287906.624792,-37588.1596421,0.350481902018,capacity_delta_anchored,tsu_anchored_q_response
+China,2029,314129.469984,287906.624792,-26222.8451921,0.350481902018,capacity_delta_anchored,tsu_anchored_q_response
+China,2030,303279.922513,287906.624792,-15373.2977213,0.350481902018,capacity_delta_anchored,tsu_anchored_q_response
+China,2031,296364.101847,287906.624792,-8457.47705477,0.350481902018,capacity_delta_anchored,tsu_anchored_q_response
+China,2032,294043.477518,287906.624792,-6136.85272593,0.350481902018,capacity_delta_anchored,tsu_anchored_q_response
+China,2033,293697.090483,287906.624792,-5790.46569073,0.350481902018,capacity_delta_anchored,tsu_anchored_q_response
+China,2034,293718.656241,287906.624792,-5812.03144893,0.350481902018,capacity_delta_anchored,tsu_anchored_q_response
+China,2035,293741.464748,287906.624792,-5834.8399562,0.350481902018,capacity_delta_anchored,tsu_anchored_q_response
+Czech Republic,2025,2619.14843375,228.148606578,-2390.99982717,0.674377559769,capacity_delta_anchored,tsu_anchored_q_response
+Czech Republic,2026,2699.11498397,228.148606578,-2470.96637739,0.674377559769,capacity_delta_anchored,tsu_anchored_q_response
+Czech Republic,2027,2765.63919017,228.148606578,-2537.4905836,0.674377559769,capacity_delta_anchored,tsu_anchored_q_response
+Czech Republic,2028,2773.14520035,228.148606578,-2544.99659377,0.674377559769,capacity_delta_anchored,tsu_anchored_q_response
+Czech Republic,2029,2614.39645902,228.148606578,-2386.24785244,0.674377559769,capacity_delta_anchored,tsu_anchored_q_response
+Czech Republic,2030,2520.53937212,1402.38912851,-1118.15024361,0.674377559769,capacity_delta_anchored,tsu_anchored_q_response
+Czech Republic,2031,2462.40570507,1402.38912851,-1060.01657657,0.674377559769,capacity_delta_anchored,tsu_anchored_q_response
+Czech Republic,2032,2431.28227462,1402.38912851,-1028.89314611,0.674377559769,capacity_delta_anchored,tsu_anchored_q_response
+Czech Republic,2033,2351.58268885,1402.38912851,-949.193560347,0.674377559769,capacity_delta_anchored,tsu_anchored_q_response
+Czech Republic,2034,2323.66160866,1402.38912851,-921.272480152,0.674377559769,capacity_delta_anchored,tsu_anchored_q_response
+Czech Republic,2035,2396.08716283,1402.38912851,-993.698034317,0.674377559769,capacity_delta_anchored,tsu_anchored_q_response
+Finland,2025,2305.28522174,1890.79297379,-414.492247947,0,capacity_delta_anchored,tsu_anchored_q_response
+Finland,2026,3024.72897514,3839.78360695,815.05463181,0,capacity_delta_anchored,tsu_anchored_q_response
+Finland,2027,3024.72897514,3839.78360695,815.05463181,0,capacity_delta_anchored,tsu_anchored_q_response
+Finland,2028,3024.72897514,3839.78360695,815.05463181,0,capacity_delta_anchored,tsu_anchored_q_response
+Finland,2029,3024.72897514,3839.78360695,815.05463181,0,capacity_delta_anchored,tsu_anchored_q_response
+Finland,2030,2963.71194332,5291.79761478,2328.08567146,0,capacity_delta_anchored,tsu_anchored_q_response
+Finland,2031,2963.71194332,5291.79761478,2328.08567146,0,capacity_delta_anchored,tsu_anchored_q_response
+Finland,2032,2963.71194332,5291.79761478,2328.08567146,0,capacity_delta_anchored,tsu_anchored_q_response
+Finland,2033,2963.71194332,5291.79761478,2328.08567146,0,capacity_delta_anchored,tsu_anchored_q_response
+Finland,2034,2963.71194332,5291.79761478,2328.08567146,0,capacity_delta_anchored,tsu_anchored_q_response
+Finland,2035,2963.71194332,5291.79761478,2328.08567146,0,capacity_delta_anchored,tsu_anchored_q_response
+France,2025,10372.7950014,5034.11679606,-5338.67820537,0.373262607558,capacity_delta_anchored,tsu_anchored_q_response
+France,2026,10363.0237596,5034.11679606,-5328.90696351,0.373262607558,capacity_delta_anchored,tsu_anchored_q_response
+France,2027,10767.9925324,6226.34301536,-4541.64951709,0.373262607558,capacity_delta_anchored,tsu_anchored_q_response
+France,2028,11003.4716909,6941.67874694,-4061.79294397,0.373262607558,capacity_delta_anchored,tsu_anchored_q_response
+France,2029,11479.6192712,8282.93324365,-3196.68602755,0.373262607558,capacity_delta_anchored,tsu_anchored_q_response
+France,2030,10937.0036362,7868.65874621,-3068.34489001,0.373262607558,capacity_delta_anchored,tsu_anchored_q_response
+France,2031,10967.0916516,7868.65874621,-3098.43290538,0.373262607558,capacity_delta_anchored,tsu_anchored_q_response
+France,2032,11003.1056582,7868.65874621,-3134.44691198,0.373262607558,capacity_delta_anchored,tsu_anchored_q_response
+France,2033,11030.4219477,7868.65874621,-3161.76320148,0.373262607558,capacity_delta_anchored,tsu_anchored_q_response
+France,2034,11048.6033378,7868.65874621,-3179.94459154,0.373262607558,capacity_delta_anchored,tsu_anchored_q_response
+France,2035,11064.8734578,7868.65874621,-3196.21471156,0.373262607558,capacity_delta_anchored,tsu_anchored_q_response
+Germany,2025,21037.4816738,18315.0086521,-2722.47302162,0.552756095912,capacity_delta_anchored,tsu_anchored_q_response
+Germany,2026,20893.2003957,18315.0086521,-2578.19174357,0.552756095912,capacity_delta_anchored,tsu_anchored_q_response
+Germany,2027,21903.5396369,23103.9334652,1200.39382827,0.552756095912,capacity_delta_anchored,tsu_anchored_q_response
+Germany,2028,21857.5576789,23103.9334652,1246.37578634,0.552756095912,capacity_delta_anchored,tsu_anchored_q_response
+Germany,2029,21830.581453,23103.9334652,1273.35201216,0.552756095912,capacity_delta_anchored,tsu_anchored_q_response
+Germany,2030,21992.0761029,24225.6636016,2233.58749876,0.552756095912,capacity_delta_anchored,tsu_anchored_q_response
+Germany,2031,21860.1114899,24225.6636016,2365.55211171,0.552756095912,capacity_delta_anchored,tsu_anchored_q_response
+Germany,2032,21789.9704561,24225.6636016,2435.6931455,0.552756095912,capacity_delta_anchored,tsu_anchored_q_response
+Germany,2033,21684.4215318,24225.6636016,2541.2420698,0.552756095912,capacity_delta_anchored,tsu_anchored_q_response
+Germany,2034,21570.0778665,24225.6636016,2655.58573511,0.552756095912,capacity_delta_anchored,tsu_anchored_q_response
+Germany,2035,21472.3920352,24225.6636016,2753.27156645,0.552756095912,capacity_delta_anchored,tsu_anchored_q_response
+Hungary,2025,786.05997786,264.403813865,-521.656163995,0.429019671366,capacity_delta_anchored,tsu_anchored_q_response
+Hungary,2026,604.994923418,264.403813865,-340.591109553,0.429019671366,capacity_delta_anchored,tsu_anchored_q_response
+Hungary,2027,595.359888434,264.403813865,-330.956074569,0.429019671366,capacity_delta_anchored,tsu_anchored_q_response
+Hungary,2028,649.921617817,264.403813865,-385.517803952,0.429019671366,capacity_delta_anchored,tsu_anchored_q_response
+Hungary,2029,693.40038575,264.403813865,-428.996571885,0.429019671366,capacity_delta_anchored,tsu_anchored_q_response
+Hungary,2030,708.287105232,264.403813865,-443.883291367,0.429019671366,capacity_delta_anchored,tsu_anchored_q_response
+Hungary,2031,740.497474398,264.403813865,-476.093660533,0.429019671366,capacity_delta_anchored,tsu_anchored_q_response
+Hungary,2032,822.796304899,264.403813865,-558.392491035,0.429019671366,capacity_delta_anchored,tsu_anchored_q_response
+Hungary,2033,896.617659819,264.403813865,-632.213845954,0.429019671366,capacity_delta_anchored,tsu_anchored_q_response
+Hungary,2034,949.070270023,264.403813865,-684.666456158,0.429019671366,capacity_delta_anchored,tsu_anchored_q_response
+Hungary,2035,1001.06827256,264.403813865,-736.664458694,0.429019671366,capacity_delta_anchored,tsu_anchored_q_response
+India,2025,24809.4754782,33274.2856383,8464.81016009,0,capacity_delta_anchored,tsu_anchored_q_response
+India,2026,26483.4719934,34474.0004794,7990.52848597,0,capacity_delta_anchored,tsu_anchored_q_response
+India,2027,28476.4015762,35727.2216907,7250.82011443,0,capacity_delta_anchored,tsu_anchored_q_response
+India,2028,30832.2225065,36945.446391,6113.22388447,0,capacity_delta_anchored,tsu_anchored_q_response
+India,2029,34172.5495808,38852.3853239,4679.83574307,0,capacity_delta_anchored,tsu_anchored_q_response
+India,2030,39265.4049732,42340.137687,3074.73271381,0,capacity_delta_anchored,tsu_anchored_q_response
+India,2031,39265.4049732,42340.137687,3074.73271381,0,capacity_delta_anchored,tsu_anchored_q_response
+India,2032,39265.4049732,42340.137687,3074.73271381,0,capacity_delta_anchored,tsu_anchored_q_response
+India,2033,39265.4049732,42340.137687,3074.73271381,0,capacity_delta_anchored,tsu_anchored_q_response
+India,2034,39265.4049732,42340.137687,3074.73271381,0,capacity_delta_anchored,tsu_anchored_q_response
+India,2035,39265.4049732,42340.137687,3074.73271381,0,capacity_delta_anchored,tsu_anchored_q_response
+Italy,2025,12756.3073278,17715.6129132,4959.30558542,0.442124339549,capacity_delta_anchored,tsu_anchored_q_response
+Italy,2026,12647.9480096,18268.9661292,5621.01811953,0.442124339549,capacity_delta_anchored,tsu_anchored_q_response
+Italy,2027,13353.9168287,21020.9761232,7667.05929447,0.442124339549,capacity_delta_anchored,tsu_anchored_q_response
+Italy,2028,13366.1616013,21020.9761232,7654.81452185,0.442124339549,capacity_delta_anchored,tsu_anchored_q_response
+Italy,2029,13396.2853506,21020.9761232,7624.69077258,0.442124339549,capacity_delta_anchored,tsu_anchored_q_response
+Italy,2030,13455.1163449,21020.9761232,7565.85977832,0.442124339549,capacity_delta_anchored,tsu_anchored_q_response
+Italy,2031,13520.2097203,21020.9761232,7500.7664029,0.442124339549,capacity_delta_anchored,tsu_anchored_q_response
+Italy,2032,13581.8484749,21020.9761232,7439.12764825,0.442124339549,capacity_delta_anchored,tsu_anchored_q_response
+Italy,2033,13638.939196,21020.9761232,7382.03692719,0.442124339549,capacity_delta_anchored,tsu_anchored_q_response
+Italy,2034,13688.3862203,21020.9761232,7332.58990288,0.442124339549,capacity_delta_anchored,tsu_anchored_q_response
+Italy,2035,13723.305493,21020.9761232,7297.67063015,0.442124339549,capacity_delta_anchored,tsu_anchored_q_response
+Japan,2025,39539.9800001,34021.3298045,-5518.65019563,0.332817048125,capacity_delta_anchored,tsu_anchored_q_response
+Japan,2026,39354.6540321,34237.8025426,-5116.85148942,0.332817048125,capacity_delta_anchored,tsu_anchored_q_response
+Japan,2027,38473.6197705,33706.5613379,-4767.05843268,0.332817048125,capacity_delta_anchored,tsu_anchored_q_response
+Japan,2028,38565.7211655,34716.7674491,-3848.9537164,0.332817048125,capacity_delta_anchored,tsu_anchored_q_response
+Japan,2029,38127.9971112,35848.3547836,-2279.64232759,0.332817048125,capacity_delta_anchored,tsu_anchored_q_response
+Japan,2030,35903.9610899,34441.4445112,-1462.51657864,0.332817048125,capacity_delta_anchored,tsu_anchored_q_response
+Japan,2031,35660.4804064,34441.4445112,-1219.03589517,0.332817048125,capacity_delta_anchored,tsu_anchored_q_response
+Japan,2032,35410.5141442,34441.4445112,-969.069632945,0.332817048125,capacity_delta_anchored,tsu_anchored_q_response
+Japan,2033,35149.6932145,34441.4445112,-708.248703278,0.332817048125,capacity_delta_anchored,tsu_anchored_q_response
+Japan,2034,34931.8067409,34441.4445112,-490.362229643,0.332817048125,capacity_delta_anchored,tsu_anchored_q_response
+Japan,2035,34713.8431595,34441.4445112,-272.398648302,0.332817048125,capacity_delta_anchored,tsu_anchored_q_response
+Mexico,2025,9265.85404064,9993.98897989,728.134939253,0.331861031546,capacity_delta_anchored,tsu_anchored_q_response
+Mexico,2026,10168.2724419,12139.5280322,1971.25559027,0.331861031546,capacity_delta_anchored,tsu_anchored_q_response
+Mexico,2027,10411.0743875,12139.5280322,1728.45364464,0.331861031546,capacity_delta_anchored,tsu_anchored_q_response
+Mexico,2028,10503.8378173,12139.5280322,1635.69021482,0.331861031546,capacity_delta_anchored,tsu_anchored_q_response
+Mexico,2029,10177.3665661,12139.5280322,1962.1614661,0.331861031546,capacity_delta_anchored,tsu_anchored_q_response
+Mexico,2030,9668.95404811,12139.5280322,2470.57398405,0.331861031546,capacity_delta_anchored,tsu_anchored_q_response
+Mexico,2031,9489.72421466,12139.5280322,2649.8038175,0.331861031546,capacity_delta_anchored,tsu_anchored_q_response
+Mexico,2032,9783.06561366,12139.5280322,2356.4624185,0.331861031546,capacity_delta_anchored,tsu_anchored_q_response
+Mexico,2033,10336.512509,12139.5280322,1803.01552317,0.331861031546,capacity_delta_anchored,tsu_anchored_q_response
+Mexico,2034,10713.3847655,12139.5280322,1426.14326666,0.331861031546,capacity_delta_anchored,tsu_anchored_q_response
+Mexico,2035,10607.1108086,12139.5280322,1532.41722354,0.331861031546,capacity_delta_anchored,tsu_anchored_q_response
+Netherlands,2025,4045.14671182,1234.01543918,-2811.13127265,0.960160515099,capacity_delta_anchored,tsu_anchored_q_response
+Netherlands,2026,4236.30309631,1234.01543918,-3002.28765714,0.960160515099,capacity_delta_anchored,tsu_anchored_q_response
+Netherlands,2027,4284.86566858,1234.01543918,-3050.8502294,0.960160515099,capacity_delta_anchored,tsu_anchored_q_response
+Netherlands,2028,4172.86100819,1234.01543918,-2938.84556902,0.960160515099,capacity_delta_anchored,tsu_anchored_q_response
+Netherlands,2029,3961.37198888,1234.01543918,-2727.3565497,0.960160515099,capacity_delta_anchored,tsu_anchored_q_response
+Netherlands,2030,3715.22575399,2117.70936932,-1597.51638467,0.960160515099,capacity_delta_anchored,tsu_anchored_q_response
+Netherlands,2031,3492.7632556,2117.70936932,-1375.05388628,0.960160515099,capacity_delta_anchored,tsu_anchored_q_response
+Netherlands,2032,3367.55399015,2117.70936932,-1249.84462083,0.960160515099,capacity_delta_anchored,tsu_anchored_q_response
+Netherlands,2033,3403.21322298,2117.70936932,-1285.50385365,0.960160515099,capacity_delta_anchored,tsu_anchored_q_response
+Netherlands,2034,3600.2871169,2117.70936932,-1482.57774758,0.960160515099,capacity_delta_anchored,tsu_anchored_q_response
+Netherlands,2035,3888.12666347,2117.70936932,-1770.41729415,0.960160515099,capacity_delta_anchored,tsu_anchored_q_response
+Norway,2025,706.665013556,653.857130307,-52.8078832489,0.226010399793,capacity_delta_anchored,tsu_anchored_q_response
+Norway,2026,677.470806271,653.857130307,-23.6136759636,0.226010399793,capacity_delta_anchored,tsu_anchored_q_response
+Norway,2027,666.376293198,653.857130307,-12.5191628913,0.226010399793,capacity_delta_anchored,tsu_anchored_q_response
+Norway,2028,660.730755319,653.857130307,-6.87362501174,0.226010399793,capacity_delta_anchored,tsu_anchored_q_response
+Norway,2029,657.426276408,653.857130307,-3.56914610112,0.226010399793,capacity_delta_anchored,tsu_anchored_q_response
+Norway,2030,655.324709206,653.857130307,-1.46757889904,0.226010399793,capacity_delta_anchored,tsu_anchored_q_response
+Norway,2031,653.90661173,653.857130307,-0.0494814232399,0.226010399793,capacity_delta_anchored,tsu_anchored_q_response
+Norway,2032,652.907446854,653.857130307,0.949683453369,0.226010399793,capacity_delta_anchored,tsu_anchored_q_response
+Norway,2033,652.179624668,653.857130307,1.67750563899,0.226010399793,capacity_delta_anchored,tsu_anchored_q_response
+Norway,2034,651.633907223,653.857130307,2.22322308435,0.226010399793,capacity_delta_anchored,tsu_anchored_q_response
+Norway,2035,651.227907289,653.857130307,2.62922301817,0.226010399793,capacity_delta_anchored,tsu_anchored_q_response
+Poland,2025,6012.91189721,4538.14857875,-1474.76331846,0.484322694584,capacity_delta_anchored,tsu_anchored_q_response
+Poland,2026,5856.7238835,4538.14857875,-1318.57530475,0.484322694584,capacity_delta_anchored,tsu_anchored_q_response
+Poland,2027,5928.37049432,4538.14857875,-1390.22191557,0.484322694584,capacity_delta_anchored,tsu_anchored_q_response
+Poland,2028,6049.40277753,4538.14857875,-1511.25419878,0.484322694584,capacity_delta_anchored,tsu_anchored_q_response
+Poland,2029,6179.56483776,4538.14857875,-1641.41625901,0.484322694584,capacity_delta_anchored,tsu_anchored_q_response
+Poland,2030,6305.25508219,4538.14857875,-1767.10650344,0.484322694584,capacity_delta_anchored,tsu_anchored_q_response
+Poland,2031,6303.73740187,4538.14857875,-1765.58882312,0.484322694584,capacity_delta_anchored,tsu_anchored_q_response
+Poland,2032,6365.28449613,4538.14857875,-1827.13591738,0.484322694584,capacity_delta_anchored,tsu_anchored_q_response
+Poland,2033,6364.62189864,4538.14857875,-1826.47331989,0.484322694584,capacity_delta_anchored,tsu_anchored_q_response
+Poland,2034,6348.74629574,4538.14857875,-1810.59771699,0.484322694584,capacity_delta_anchored,tsu_anchored_q_response
+Poland,2035,6359.26154684,4538.14857875,-1821.11296809,0.484322694584,capacity_delta_anchored,tsu_anchored_q_response
+Portugal,2025,1096.04550618,2060.10662099,964.061114812,0.174191912389,capacity_delta_anchored,tsu_anchored_q_response
+Portugal,2026,1108.21548503,2060.10662099,951.891135962,0.174191912389,capacity_delta_anchored,tsu_anchored_q_response
+Portugal,2027,1125.16960962,2060.10662099,934.937011367,0.174191912389,capacity_delta_anchored,tsu_anchored_q_response
+Portugal,2028,1140.34751742,2060.10662099,919.759103573,0.174191912389,capacity_delta_anchored,tsu_anchored_q_response
+Portugal,2029,1142.73111123,2060.10662099,917.375509759,0.174191912389,capacity_delta_anchored,tsu_anchored_q_response
+Portugal,2030,1141.46402644,2060.10662099,918.64259455,0.174191912389,capacity_delta_anchored,tsu_anchored_q_response
+Portugal,2031,1140.76016914,2060.10662099,919.34645185,0.174191912389,capacity_delta_anchored,tsu_anchored_q_response
+Portugal,2032,1140.55759706,2060.10662099,919.549023927,0.174191912389,capacity_delta_anchored,tsu_anchored_q_response
+Portugal,2033,1140.51211804,2060.10662099,919.594502954,0.174191912389,capacity_delta_anchored,tsu_anchored_q_response
+Portugal,2034,1140.50303624,2060.10662099,919.603584754,0.174191912389,capacity_delta_anchored,tsu_anchored_q_response
+Portugal,2035,1140.50131884,2060.10662099,919.60530215,0.174191912389,capacity_delta_anchored,tsu_anchored_q_response
+Romania,2025,2078.43814745,665.185680172,-1413.25246727,0.383017187135,capacity_delta_anchored,tsu_anchored_q_response
+Romania,2026,1954.64936689,788.686016171,-1165.96335072,0.383017187135,capacity_delta_anchored,tsu_anchored_q_response
+Romania,2027,1901.11754666,788.686016171,-1112.43153049,0.383017187135,capacity_delta_anchored,tsu_anchored_q_response
+Romania,2028,1921.39652794,788.686016171,-1132.71051177,0.383017187135,capacity_delta_anchored,tsu_anchored_q_response
+Romania,2029,1956.99524899,788.686016171,-1168.30923282,0.383017187135,capacity_delta_anchored,tsu_anchored_q_response
+Romania,2030,1989.45540058,2970.52528549,981.069884913,0.383017187135,capacity_delta_anchored,tsu_anchored_q_response
+Romania,2031,2014.66195765,2970.52528549,955.863327842,0.383017187135,capacity_delta_anchored,tsu_anchored_q_response
+Romania,2032,2034.85117205,2970.52528549,935.67411344,0.383017187135,capacity_delta_anchored,tsu_anchored_q_response
+Romania,2033,2065.87497947,2970.52528549,904.650306025,0.383017187135,capacity_delta_anchored,tsu_anchored_q_response
+Romania,2034,2114.31170384,2970.52528549,856.213581649,0.383017187135,capacity_delta_anchored,tsu_anchored_q_response
+Romania,2035,2185.54953102,2970.52528549,784.975754469,0.383017187135,capacity_delta_anchored,tsu_anchored_q_response
+Russia,2025,26568.9036672,27173.6754404,604.771773287,0.647101900463,capacity_delta_anchored,tsu_anchored_q_response
+Russia,2026,27980.715596,28201.6280861,220.91249012,0.647101900463,capacity_delta_anchored,tsu_anchored_q_response
+Russia,2027,29254.2271169,28201.6280861,-1052.59903085,0.647101900463,capacity_delta_anchored,tsu_anchored_q_response
+Russia,2028,30690.1967656,28201.6280861,-2488.56867947,0.647101900463,capacity_delta_anchored,tsu_anchored_q_response
+Russia,2029,32248.3731738,28201.6280861,-4046.74508776,0.647101900463,capacity_delta_anchored,tsu_anchored_q_response
+Russia,2030,33818.560225,28201.6280861,-5616.93213891,0.647101900463,capacity_delta_anchored,tsu_anchored_q_response
+Russia,2031,35307.0320485,28201.6280861,-7105.40396239,0.647101900463,capacity_delta_anchored,tsu_anchored_q_response
+Russia,2032,36700.443813,28201.6280861,-8498.81572694,0.647101900463,capacity_delta_anchored,tsu_anchored_q_response
+Russia,2033,38028.4697622,28201.6280861,-9826.8416761,0.647101900463,capacity_delta_anchored,tsu_anchored_q_response
+Russia,2034,39310.6950292,28201.6280861,-11109.0669431,0.647101900463,capacity_delta_anchored,tsu_anchored_q_response
+Russia,2035,40509.1194604,28201.6280861,-12307.4913743,0.647101900463,capacity_delta_anchored,tsu_anchored_q_response
+Slovakia,2025,1690.00369472,1179.5999771,-510.40371762,0,capacity_delta_anchored,tsu_anchored_q_response
+Slovakia,2026,1690.00369472,1179.5999771,-510.40371762,0,capacity_delta_anchored,tsu_anchored_q_response
+Slovakia,2027,1690.00369472,1179.5999771,-510.40371762,0,capacity_delta_anchored,tsu_anchored_q_response
+Slovakia,2028,1690.00369472,1179.5999771,-510.40371762,0,capacity_delta_anchored,tsu_anchored_q_response
+Slovakia,2029,1690.00369472,1179.5999771,-510.40371762,0,capacity_delta_anchored,tsu_anchored_q_response
+Slovakia,2030,1690.00369472,1179.5999771,-510.40371762,0,capacity_delta_anchored,tsu_anchored_q_response
+Slovakia,2031,1690.00369472,1179.5999771,-510.40371762,0,capacity_delta_anchored,tsu_anchored_q_response
+Slovakia,2032,1690.00369472,1179.5999771,-510.40371762,0,capacity_delta_anchored,tsu_anchored_q_response
+Slovakia,2033,1690.00369472,1179.5999771,-510.40371762,0,capacity_delta_anchored,tsu_anchored_q_response
+Slovakia,2034,1690.00369472,1179.5999771,-510.40371762,0,capacity_delta_anchored,tsu_anchored_q_response
+Slovakia,2035,1690.00369472,1179.5999771,-510.40371762,0,capacity_delta_anchored,tsu_anchored_q_response
+Slovenia,2025,647.354098881,702.190434782,54.8363359014,0.731027722894,capacity_delta_anchored,tsu_anchored_q_response
+Slovenia,2026,666.919187344,702.190434782,35.2712474379,0.731027722894,capacity_delta_anchored,tsu_anchored_q_response
+Slovenia,2027,690.950043757,702.190434782,11.2403910254,0.731027722894,capacity_delta_anchored,tsu_anchored_q_response
+Slovenia,2028,719.976147759,702.190434782,-17.7857129769,0.731027722894,capacity_delta_anchored,tsu_anchored_q_response
+Slovenia,2029,755.320621151,702.190434782,-53.1301863693,0.731027722894,capacity_delta_anchored,tsu_anchored_q_response
+Slovenia,2030,798.329897887,702.190434782,-96.1394631054,0.731027722894,capacity_delta_anchored,tsu_anchored_q_response
+Slovenia,2031,830.837974151,702.190434782,-128.647539369,0.731027722894,capacity_delta_anchored,tsu_anchored_q_response
+Slovenia,2032,845.59591378,702.190434782,-143.405478998,0.731027722894,capacity_delta_anchored,tsu_anchored_q_response
+Slovenia,2033,858.369723468,702.190434782,-156.179288686,0.731027722894,capacity_delta_anchored,tsu_anchored_q_response
+Slovenia,2034,872.934561122,702.190434782,-170.74412634,0.731027722894,capacity_delta_anchored,tsu_anchored_q_response
+Slovenia,2035,881.416533141,702.190434782,-179.226098359,0.731027722894,capacity_delta_anchored,tsu_anchored_q_response
+South Africa,2025,3083.27957759,2721.24715513,-362.032422456,0.624214070732,capacity_delta_anchored,tsu_anchored_q_response
+South Africa,2026,2891.35081254,2721.24715513,-170.103657414,0.624214070732,capacity_delta_anchored,tsu_anchored_q_response
+South Africa,2027,3119.58256028,3913.03350498,793.450944699,0.624214070732,capacity_delta_anchored,tsu_anchored_q_response
+South Africa,2028,3329.12262416,3913.03350498,583.910880821,0.624214070732,capacity_delta_anchored,tsu_anchored_q_response
+South Africa,2029,3395.12284209,3913.03350498,517.910662892,0.624214070732,capacity_delta_anchored,tsu_anchored_q_response
+South Africa,2030,3422.87289608,3913.03350498,490.160608903,0.624214070732,capacity_delta_anchored,tsu_anchored_q_response
+South Africa,2031,3436.59332933,3913.03350498,476.440175654,0.624214070732,capacity_delta_anchored,tsu_anchored_q_response
+South Africa,2032,3444.11948656,3913.03350498,468.914018424,0.624214070732,capacity_delta_anchored,tsu_anchored_q_response
+South Africa,2033,3448.55911051,3913.03350498,464.474394472,0.624214070732,capacity_delta_anchored,tsu_anchored_q_response
+South Africa,2034,3451.32370744,3913.03350498,461.709797538,0.624214070732,capacity_delta_anchored,tsu_anchored_q_response
+South Africa,2035,3453.11925531,3913.03350498,459.914249666,0.624214070732,capacity_delta_anchored,tsu_anchored_q_response
+South Korea,2025,24992.173978,26428.4082726,1436.23429459,0.275799550624,capacity_delta_anchored,tsu_anchored_q_response
+South Korea,2026,25317.2475129,27927.1825795,2609.93506663,0.275799550624,capacity_delta_anchored,tsu_anchored_q_response
+South Korea,2027,25347.8128328,27969.1482601,2621.33542728,0.275799550624,capacity_delta_anchored,tsu_anchored_q_response
+South Korea,2028,25372.9464539,27969.1482601,2596.2018062,0.275799550624,capacity_delta_anchored,tsu_anchored_q_response
+South Korea,2029,25394.1775306,27969.1482601,2574.9707295,0.275799550624,capacity_delta_anchored,tsu_anchored_q_response
+South Korea,2030,25410.6232395,27969.1482601,2558.52502066,0.275799550624,capacity_delta_anchored,tsu_anchored_q_response
+South Korea,2031,25422.9030843,27969.1482601,2546.24517578,0.275799550624,capacity_delta_anchored,tsu_anchored_q_response
+South Korea,2032,25433.208969,27969.1482601,2535.9392911,0.275799550624,capacity_delta_anchored,tsu_anchored_q_response
+South Korea,2033,25442.6706071,27969.1482601,2526.47765305,0.275799550624,capacity_delta_anchored,tsu_anchored_q_response
+South Korea,2034,25459.4955995,27969.1482601,2509.65266063,0.275799550624,capacity_delta_anchored,tsu_anchored_q_response
+South Korea,2035,25470.1486078,27969.1482601,2498.99965232,0.275799550624,capacity_delta_anchored,tsu_anchored_q_response
+Spain,2025,7049.31736632,9595.03973249,2545.72236616,0.41742138724,capacity_delta_anchored,tsu_anchored_q_response
+Spain,2026,7020.7007757,9595.03973249,2574.33895679,0.41742138724,capacity_delta_anchored,tsu_anchored_q_response
+Spain,2027,6979.09090614,9595.03973249,2615.94882634,0.41742138724,capacity_delta_anchored,tsu_anchored_q_response
+Spain,2028,6935.78061235,9595.03973249,2659.25912014,0.41742138724,capacity_delta_anchored,tsu_anchored_q_response
+Spain,2029,7064.32196951,10620.668654,3556.34668446,0.41742138724,capacity_delta_anchored,tsu_anchored_q_response
+Spain,2030,7209.31962124,11372.7965297,4163.47690848,0.41742138724,capacity_delta_anchored,tsu_anchored_q_response
+Spain,2031,7250.6845506,11372.7965297,4122.11197912,0.41742138724,capacity_delta_anchored,tsu_anchored_q_response
+Spain,2032,7267.53470811,11372.7965297,4105.26182162,0.41742138724,capacity_delta_anchored,tsu_anchored_q_response
+Spain,2033,7272.76354782,11372.7965297,4100.0329819,0.41742138724,capacity_delta_anchored,tsu_anchored_q_response
+Spain,2034,7273.32424925,11372.7965297,4099.47228047,0.41742138724,capacity_delta_anchored,tsu_anchored_q_response
+Spain,2035,7272.54725441,11372.7965297,4100.24927531,0.41742138724,capacity_delta_anchored,tsu_anchored_q_response
+Sweden,2025,3214.81242363,1832.64544898,-1382.16697465,0.696211519228,capacity_delta_anchored,tsu_anchored_q_response
+Sweden,2026,3679.15079082,3296.54613185,-382.604658975,0.696211519228,capacity_delta_anchored,tsu_anchored_q_response
+Sweden,2027,3680.90181159,3910.78037017,229.878558577,0.696211519228,capacity_delta_anchored,tsu_anchored_q_response
+Sweden,2028,3641.32209903,3910.78037017,269.458271137,0.696211519228,capacity_delta_anchored,tsu_anchored_q_response
+Sweden,2029,3563.13269549,5023.93823567,1460.80554018,0.696211519228,capacity_delta_anchored,tsu_anchored_q_response
+Sweden,2030,4055.88588594,6487.83891854,2431.9530326,0.696211519228,capacity_delta_anchored,tsu_anchored_q_response
+Sweden,2031,4194.09710201,6487.83891854,2293.74181654,0.696211519228,capacity_delta_anchored,tsu_anchored_q_response
+Sweden,2032,4298.7316559,6487.83891854,2189.10726265,0.696211519228,capacity_delta_anchored,tsu_anchored_q_response
+Sweden,2033,4383.89680374,6487.83891854,2103.9421148,0.696211519228,capacity_delta_anchored,tsu_anchored_q_response
+Sweden,2034,4479.05477365,6487.83891854,2008.78414489,0.696211519228,capacity_delta_anchored,tsu_anchored_q_response
+Sweden,2035,4599.99175371,6487.83891854,1887.84716484,0.696211519228,capacity_delta_anchored,tsu_anchored_q_response
+Switzerland,2025,1679.97512773,1288.90393568,-391.071192057,0.355968984354,capacity_delta_anchored,tsu_anchored_q_response
+Switzerland,2026,1673.69096572,1288.90393568,-384.787030044,0.355968984354,capacity_delta_anchored,tsu_anchored_q_response
+Switzerland,2027,1671.91624301,1288.90393568,-383.012307338,0.355968984354,capacity_delta_anchored,tsu_anchored_q_response
+Switzerland,2028,1671.11134706,1288.90393568,-382.207411386,0.355968984354,capacity_delta_anchored,tsu_anchored_q_response
+Switzerland,2029,1670.6948139,1288.90393568,-381.790878224,0.355968984354,capacity_delta_anchored,tsu_anchored_q_response
+Switzerland,2030,1670.44510958,1288.90393568,-381.541173907,0.355968984354,capacity_delta_anchored,tsu_anchored_q_response
+Switzerland,2031,1670.2949376,1288.90393568,-381.391001925,0.355968984354,capacity_delta_anchored,tsu_anchored_q_response
+Switzerland,2032,1670.23377587,1288.90393568,-381.329840196,0.355968984354,capacity_delta_anchored,tsu_anchored_q_response
+Switzerland,2033,1670.19508454,1288.90393568,-381.291148863,0.355968984354,capacity_delta_anchored,tsu_anchored_q_response
+Switzerland,2034,1670.17797496,1288.90393568,-381.274039285,0.355968984354,capacity_delta_anchored,tsu_anchored_q_response
+Switzerland,2035,1670.18220522,1288.90393568,-381.278269541,0.355968984354,capacity_delta_anchored,tsu_anchored_q_response
+Thailand,2025,4617.22445025,5209.08113892,591.856688667,0.1848463619,capacity_delta_anchored,tsu_anchored_q_response
+Thailand,2026,4681.6118291,5209.08113892,527.469309815,0.1848463619,capacity_delta_anchored,tsu_anchored_q_response
+Thailand,2027,4740.16797452,5209.08113892,468.913164396,0.1848463619,capacity_delta_anchored,tsu_anchored_q_response
+Thailand,2028,4789.62863864,5209.08113892,419.452500276,0.1848463619,capacity_delta_anchored,tsu_anchored_q_response
+Thailand,2029,5569.07839433,6765.98063363,1196.9022393,0.1848463619,capacity_delta_anchored,tsu_anchored_q_response
+Thailand,2030,5608.97425915,6765.98063363,1157.00637448,0.1848463619,capacity_delta_anchored,tsu_anchored_q_response
+Thailand,2031,5642.9971949,6765.98063363,1122.98343873,0.1848463619,capacity_delta_anchored,tsu_anchored_q_response
+Thailand,2032,5677.69141347,6765.98063363,1088.28922016,0.1848463619,capacity_delta_anchored,tsu_anchored_q_response
+Thailand,2033,5717.6099704,6765.98063363,1048.37066323,0.1848463619,capacity_delta_anchored,tsu_anchored_q_response
+Thailand,2034,5771.69449969,6765.98063363,994.286133936,0.1848463619,capacity_delta_anchored,tsu_anchored_q_response
+Thailand,2035,5819.8194395,6765.98063363,946.161194131,0.1848463619,capacity_delta_anchored,tsu_anchored_q_response
+Türkiye,2025,8434.84220342,29340.2561588,20905.4139554,0.143798649416,capacity_delta_anchored,tsu_anchored_q_response
+Türkiye,2026,8851.92671582,31849.4652362,22997.5385204,0.143798649416,capacity_delta_anchored,tsu_anchored_q_response
+Türkiye,2027,8952.16007288,31849.4652362,22897.3051633,0.143798649416,capacity_delta_anchored,tsu_anchored_q_response
+Türkiye,2028,9127.81529964,32633.5930729,23505.7777733,0.143798649416,capacity_delta_anchored,tsu_anchored_q_response
+Türkiye,2029,9185.93118346,32633.5930729,23447.6618895,0.143798649416,capacity_delta_anchored,tsu_anchored_q_response
+Türkiye,2030,9606.36578837,35080.0719234,25473.706135,0.143798649416,capacity_delta_anchored,tsu_anchored_q_response
+Türkiye,2031,9703.8244055,35080.0719234,25376.2475179,0.143798649416,capacity_delta_anchored,tsu_anchored_q_response
+Türkiye,2032,9753.0512313,35080.0719234,25327.0206921,0.143798649416,capacity_delta_anchored,tsu_anchored_q_response
+Türkiye,2033,9785.51311318,35080.0719234,25294.5588102,0.143798649416,capacity_delta_anchored,tsu_anchored_q_response
+Türkiye,2034,9809.42238371,35080.0719234,25270.6495397,0.143798649416,capacity_delta_anchored,tsu_anchored_q_response
+Türkiye,2035,9828.20838151,35080.0719234,25251.8635419,0.143798649416,capacity_delta_anchored,tsu_anchored_q_response
+Ukraine,2025,3002.01472982,2880.17564924,-121.839080579,0.396743902425,capacity_delta_anchored,tsu_anchored_q_response
+Ukraine,2026,3175.75613587,2880.17564924,-295.580486626,0.396743902425,capacity_delta_anchored,tsu_anchored_q_response
+Ukraine,2027,3275.43454866,2880.17564924,-395.258899422,0.396743902425,capacity_delta_anchored,tsu_anchored_q_response
+Ukraine,2028,3303.16250062,2880.17564924,-422.986851381,0.396743902425,capacity_delta_anchored,tsu_anchored_q_response
+Ukraine,2029,3226.45942694,2880.17564924,-346.283777703,0.396743902425,capacity_delta_anchored,tsu_anchored_q_response
+Ukraine,2030,2962.64084622,2880.17564924,-82.4651969823,0.396743902425,capacity_delta_anchored,tsu_anchored_q_response
+Ukraine,2031,2811.33964756,2880.17564924,68.8360016775,0.396743902425,capacity_delta_anchored,tsu_anchored_q_response
+Ukraine,2032,2871.27868443,2880.17564924,8.89696481205,0.396743902425,capacity_delta_anchored,tsu_anchored_q_response
+Ukraine,2033,2914.90907491,2880.17564924,-34.7334256705,0.396743902425,capacity_delta_anchored,tsu_anchored_q_response
+Ukraine,2034,2903.37364728,2880.17564924,-23.1979980382,0.396743902425,capacity_delta_anchored,tsu_anchored_q_response
+Ukraine,2035,2890.82071857,2880.17564924,-10.645069324,0.396743902425,capacity_delta_anchored,tsu_anchored_q_response
+United Kingdom,2025,8968.06431895,1615.3229671,-7352.74135185,0.594619535804,capacity_delta_anchored,tsu_anchored_q_response
+United Kingdom,2026,8933.86652161,1720.35807339,-7213.50844822,0.594619535804,capacity_delta_anchored,tsu_anchored_q_response
+United Kingdom,2027,9087.5420628,3064.80743397,-6022.73462883,0.594619535804,capacity_delta_anchored,tsu_anchored_q_response
+United Kingdom,2028,9234.96621486,3064.80743397,-6170.15878089,0.594619535804,capacity_delta_anchored,tsu_anchored_q_response
+United Kingdom,2029,9335.89079432,3064.80743397,-6271.08336035,0.594619535804,capacity_delta_anchored,tsu_anchored_q_response
+United Kingdom,2030,9440.24449765,3392.51696561,-6047.72753204,0.594619535804,capacity_delta_anchored,tsu_anchored_q_response
+United Kingdom,2031,9514.99588334,3392.51696561,-6122.47891773,0.594619535804,capacity_delta_anchored,tsu_anchored_q_response
+United Kingdom,2032,9560.1641877,3392.51696561,-6167.64722209,0.594619535804,capacity_delta_anchored,tsu_anchored_q_response
+United Kingdom,2033,9587.02785284,3392.51696561,-6194.51088723,0.594619535804,capacity_delta_anchored,tsu_anchored_q_response
+United Kingdom,2034,9607.22018362,3392.51696561,-6214.703218,0.594619535804,capacity_delta_anchored,tsu_anchored_q_response
+United Kingdom,2035,9633.19907015,3392.51696561,-6240.68210454,0.594619535804,capacity_delta_anchored,tsu_anchored_q_response
+United States,2025,68142.2951796,61681.1712804,-6461.12389921,0.351701835984,capacity_delta_anchored,tsu_anchored_q_response
+United States,2026,68562.6403097,61015.6877123,-7546.95259746,0.351701835984,capacity_delta_anchored,tsu_anchored_q_response
+United States,2027,70788.0277955,64201.5133044,-6586.51449112,0.351701835984,capacity_delta_anchored,tsu_anchored_q_response
+United States,2028,71750.6197884,64201.5133044,-7549.10648401,0.351701835984,capacity_delta_anchored,tsu_anchored_q_response
+United States,2029,74275.1944137,68236.8923878,-6038.30202592,0.351701835984,capacity_delta_anchored,tsu_anchored_q_response
+United States,2030,75018.4019299,68236.8923878,-6781.50954208,0.351701835984,capacity_delta_anchored,tsu_anchored_q_response
+United States,2031,75591.051679,68236.8923878,-7354.1592912,0.351701835984,capacity_delta_anchored,tsu_anchored_q_response
+United States,2032,76028.4395835,68236.8923878,-7791.54719572,0.351701835984,capacity_delta_anchored,tsu_anchored_q_response
+United States,2033,76392.4416798,68236.8923878,-8155.54929197,0.351701835984,capacity_delta_anchored,tsu_anchored_q_response
+United States,2034,76695.5545749,68236.8923878,-8458.66218714,0.351701835984,capacity_delta_anchored,tsu_anchored_q_response
+United States,2035,76887.2011275,68236.8923878,-8650.30873974,0.351701835984,capacity_delta_anchored,tsu_anchored_q_response
