@@ -15,7 +15,16 @@ def predict(panel: pd.DataFrame,params:pd.DataFrame,curves:pd.DataFrame) -> pd.D
     required={'country','year','Q_input_kt','TSU_model_input_kt'}
     if not required.issubset(panel):
         raise ValueError('Input columns required: '+', '.join(sorted(required)))
+    panel=panel.copy()
+    if panel.country.isna().any(): raise ValueError('Missing country label')
+    years=pd.to_numeric(panel.year,errors='raise')
+    if not np.isfinite(years).all() or not (years%1==0).all(): raise ValueError('Years must be finite integers')
+    panel['year']=years.astype(int)
+    for col in ['Q_input_kt','TSU_model_input_kt']:
+        panel[col]=pd.to_numeric(panel[col],errors='raise')
+        if np.isinf(panel[col]).any() or (panel[col].dropna()<0).any(): raise ValueError(f'Negative or infinite input in {col}')
     if panel.duplicated(['country','year']).any():raise ValueError('Duplicate country/year input rows')
+    if params.country.duplicated().any(): raise ValueError('Duplicate fitted country parameters')
     out=[]
     pp=params.set_index('country')
     for country,g in panel.groupby('country',sort=True):
@@ -25,10 +34,12 @@ def predict(panel: pd.DataFrame,params:pd.DataFrame,curves:pd.DataFrame) -> pd.D
         if not gg.index.is_unique:raise ValueError(f'Duplicate year in {country}')
         c=curves.loc[curves.country.eq(country)].sort_values('lag')
         lags=c.lag.to_numpy(dtype=int)
-        if set(lags)!=set(range(36)):
+        if len(lags)!=36 or set(lags)!=set(range(36)):
             raise ValueError(f'Expected exactly lags 0..35 for {country}')
         weights=c.effective_release_weight.to_numpy(dtype=float)
         alpha=float(pp.at[country,'alpha_production'])
+        if not np.isfinite(weights).all() or (weights<0).any() or not 0<=alpha<=.5 or weights.sum()>1+1e-10:
+            raise ValueError(f'Invalid fitted response for {country}')
         for year,r in gg.iterrows():
             y=int(year)
             if not np.isfinite(float(r['Q_input_kt'])):

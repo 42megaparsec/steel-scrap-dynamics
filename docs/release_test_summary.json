@@ -1,0 +1,13 @@
+{
+  "numerical_validation": "132 passed, 0 failed",
+  "public_tool_smoke_tests": "31 country exports; India zero-kernel plot; 31 constant-input replays; synthetic replay 70 rows; fractional year rejection",
+  "examples": "6 regenerated; extra BACI 2010 network and Japan annual trends; Germany export",
+  "research_source": "both scripts compiled; both --help commands; all 9 model self-tests passed",
+  "environment": {
+    "python": "3.13.5",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8"
+  },
+  "full_model_refit_or_manuscript_render_rerun": false
+}

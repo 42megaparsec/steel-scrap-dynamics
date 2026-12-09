@@ -42,7 +42,7 @@ def main():
     ax.grid(axis='y',alpha=.2)
     if a.output is None:
         stem=re.sub(r'[^A-Za-z0-9]+','_',canonical).strip('_').lower()
-        a.output=ROOT/f'figures/verification/{stem}_baci_trade_trends_2000_2024.png'
+        a.output=ROOT/f'outputs/verification/{stem}_baci_trade_trends_2000_2024.png'
     a.output.parent.mkdir(parents=True,exist_ok=True)
     fig.savefig(a.output,dpi=190)
     plt.close(fig)

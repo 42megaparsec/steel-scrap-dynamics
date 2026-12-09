@@ -1,0 +1,32 @@
+# Never inadvertently commit provider-restricted inputs or working archives
+local_inputs/
+data/private/
+data/raw/
+private/
+restricted/
+raw_data/
+*.pkl
+*.pickle
+*.pk
+*.xlsx
+*.xls
+*.pdf
+*.zip
+.env
+.env.*
+# Python and common local-generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+# Keep checked-in examples but exclude untracked scratch outputs
+outputs/
+
+# Research runs can contain restricted intermediate tables. Use outputs/ explicitly.
+save2/
+research_code/paper_figures_publication_*/
+research_code/steel_scrap_forward_pipeline_*/
+research_code/_scrap_*cache*/

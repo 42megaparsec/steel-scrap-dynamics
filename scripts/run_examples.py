@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parents[1]
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('--out-dir',type=Path,default=ROOT/'figures/verification')
+    ap.add_argument('--out-dir',type=Path,default=ROOT/'outputs/verification')
     a=ap.parse_args()
     a.out_dir.mkdir(parents=True,exist_ok=True)
     tasks=[
@@ -17,7 +17,7 @@ def main():
         ('plot_trade_trends.py',['--country','Germany'],'germany_baci_trade_trends_2000_2024.png'),
         ('plot_capacity.py',['--country','Germany'], 'germany_capacity.png'),
         ('plot_country_forecast.py',['--country','Germany'], 'germany_scrap_forecast.png'),
-        ('plot_forecast_summary.py',[], 'validated24_forecast_summary.png'),
+        ('plot_forecast_summary.py',[], 'validated26_forecast_summary.png'),
         ('plot_validation.py',[],'country_validation_wape.png'),
     ]
     for name,opts,png in tasks:

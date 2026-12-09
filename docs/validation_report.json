@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "n_passed": 85,
+  "n_passed": 132,
   "n_failed": 0,
   "checks": [
     {
@@ -16,17 +16,17 @@
     {
       "check": "file non-empty: prior",
       "passed": true,
-      "detail": "rows=5050"
+      "detail": "rows=5248"
     },
     {
       "check": "file non-empty: subset",
       "passed": true,
-      "detail": "rows=10183"
+      "detail": "rows=11296"
     },
     {
       "check": "file non-empty: capacity",
       "passed": true,
-      "detail": "rows=2916"
+      "detail": "rows=3336"
     },
     {
       "check": "file non-empty: forecast",
@@ -36,7 +36,7 @@
     {
       "check": "file non-empty: flows",
       "passed": true,
-      "detail": "rows=55550"
+      "detail": "rows=57728"
     },
     {
       "check": "file non-empty: validation",
@@ -51,7 +51,7 @@
     {
       "check": "file non-empty: components",
       "passed": true,
-      "detail": "rows=36"
+      "detail": "rows=37"
     },
     {
       "check": "file non-empty: curves",
@@ -67,6 +67,46 @@
       "check": "file non-empty: synthetic",
       "passed": true,
       "detail": "rows=140"
+    },
+    {
+      "check": "file non-empty: tsu",
+      "passed": true,
+      "detail": "rows=124"
+    },
+    {
+      "check": "file non-empty: rolling",
+      "passed": true,
+      "detail": "rows=93"
+    },
+    {
+      "check": "file non-empty: pooled",
+      "passed": true,
+      "detail": "rows=6"
+    },
+    {
+      "check": "file non-empty: tradecheck",
+      "passed": true,
+      "detail": "rows=155"
+    },
+    {
+      "check": "file non-empty: recovery",
+      "passed": true,
+      "detail": "rows=14"
+    },
+    {
+      "check": "file non-empty: diagnostics",
+      "passed": true,
+      "detail": "rows=11"
+    },
+    {
+      "check": "file non-empty: regions",
+      "passed": true,
+      "detail": "rows=55"
+    },
+    {
+      "check": "file non-empty: demand_coeffs",
+      "passed": true,
+      "detail": "rows=1"
     },
     {
       "check": "unique keys: observed",
@@ -224,12 +264,17 @@
       "detail": ""
     },
     {
+      "check": "BACI prior exactly reproduces annual mean after alias harmonization",
+      "passed": true,
+      "detail": "pairs=5248, max_abs_kt=4.55e-13"
+    },
+    {
       "check": "unique keys: capacity",
       "passed": true,
       "detail": "country, year"
     },
     {
-      "check": "capacity years 2000-2030",
+      "check": "capacity years 2000-2035",
       "passed": true,
       "detail": ""
     },
@@ -286,7 +331,7 @@
     {
       "check": "forecast gap = use - generation",
       "passed": true,
-      "detail": "max_abs_kt=7e-07"
+      "detail": "max_abs_kt=5.82e-11"
     },
     {
       "check": "no anchored Worldsteel predictor or historical observed field in forecast",
@@ -304,7 +349,7 @@
       "detail": ""
     },
     {
-      "check": "24-country 20%+20% primary selection",
+      "check": "26-country 20%+20% primary selection",
       "passed": true,
       "detail": ""
     },
@@ -329,7 +374,7 @@
       "detail": ""
     },
     {
-      "check": "trade method partial24",
+      "check": "trade method partial net balance",
       "passed": true,
       "detail": ""
     },
@@ -339,9 +384,9 @@
       "detail": ""
     },
     {
-      "check": "trade net imports balance 24 modeled gaps",
+      "check": "trade net imports balance 26 retained gaps",
       "passed": true,
-      "detail": "max_abs_kt=3.70622001e-06"
+      "detail": "max_abs_kt=3.39104554e-06"
     },
     {
       "check": "same named trade partners for each forecast year",
@@ -376,15 +421,200 @@
     {
       "check": "kernel weights sum to fitted beta",
       "passed": true,
-      "detail": "max_abs=6.79e-13"
+      "detail": "max_abs=3.44e-15"
     },
     {
       "check": "effective mode coefficients sum to beta",
       "passed": true,
-      "detail": "max_abs=1e-12"
+      "detail": "max_abs=2.22e-16"
     },
     {
       "check": "country calibration fitted through 2024",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "retained forecast flags",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "future sensitivity bounds include central scenario",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "full kernel lag coverage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "effective K matches component counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "production-only kernels have undefined normalized weights",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "positive kernels normalize to one",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "physical coefficient bounds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "forecast recovery rates match fitted coefficients",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "BACI validation subset equals annual edges touching all 31 modeled countries",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique keys: national trade consistency",
+      "passed": true,
+      "detail": "country, year"
+    },
+    {
+      "check": "155 national trade comparisons reproduce observed imports and exports",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "national net trade sign convention",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "130 retained trade comparisons and paper statistics",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "trade prior weights match public BACI prior",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "external-to-external flows unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "trade scope flags",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all historic links retained in each forecast year",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "trade floor support labels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "11 converged years and 26/196 trade domains",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique keys: TSU extrapolation parameters",
+      "passed": true,
+      "detail": "country, as_of_year"
+    },
+    {
+      "check": "TSU 124 country-origin coefficient sets",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "final TSU function counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "TSU retained flag matches country selection",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique keys: rolling validation",
+      "passed": true,
+      "detail": "country, fold"
+    },
+    {
+      "check": "rolling validation covers 31 countries and 3 folds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "rolling final fold matches conditional_scrap_wape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "rolling final fold matches end_to_end_scrap_wape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "rolling final fold matches scrap_persistence_wape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "paper pooled validation values",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "regional total matches retained forecasts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "paper 2035 generation requirement and shortage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique keys: recovery scenario",
+      "passed": true,
+      "detail": "country, year"
+    },
+    {
+      "check": "recovery table covers all shortage countries",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "recovery cap country set",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "recovery current rates equal model rates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "gross import comparison matches BACI and scenario",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "scrap demand fitted coefficients",
       "passed": true,
       "detail": ""
     },
@@ -405,6 +635,11 @@
     },
     {
       "check": "annual BACI metadata flag is accurate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "metadata retained flags match selection",
       "passed": true,
       "detail": ""
     },
@@ -430,7 +665,7 @@
     }
   ],
   "warnings": [
-    "Frozen BACI 2020-2024 model trade prior and validation-support subset differ from the supplied full annual extract. See docs/BACI_RECONCILIATION.md; do not treat them as equivalent vintages.",
+    "Original CEPII release vintage remains unverified; model prior reconciles numerically with this supplied annual extract.",
     "Capacity absent for 312 country-years, including earlier years for some countries; left blank, not zero"
   ],
   "highlights": {
@@ -462,13 +697,13 @@
       2024
     ],
     "annual_BACI_records": 74580,
-    "frozen_trade_prior_distinct_from_new_annual_extract": true,
+    "trade_prior_matches_annual_extract": true,
     "BACI_validation_subset_not_global": true,
     "GEM_countries": 97,
     "forecast_countries": 31,
-    "validated_countries": 24,
-    "future_trade_pairs_rows": 55550,
-    "max_trade_balance_error_kt": 3.7062200135551393e-06,
-    "max_kernel_beta_error": 6.790124018607457e-13
+    "validated_countries": 26,
+    "future_trade_pairs_rows": 57728,
+    "max_trade_balance_error_kt": 3.3910455385921523e-06,
+    "max_kernel_beta_error": 3.4416913763379853e-15
   }
 }

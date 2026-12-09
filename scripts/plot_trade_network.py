@@ -18,7 +18,7 @@ def main():
     args=p.parse_args()
     d=pd.read_csv(ROOT/'data/baci/baci_hs7204_annual_2000_2024.csv')
     if args.output is None:
-        args.output=ROOT/f'figures/verification/baci_trade_network_{args.year}.png'
+        args.output=ROOT/f'outputs/verification/baci_trade_network_{args.year}.png'
     d=d.loc[d.year.eq(args.year)].nlargest(args.top_edges,'flow_kt')
     if d.empty:raise SystemExit('Requested observation absent')
     left=sorted(d.exporter.unique(),key=lambda s:-float(d.loc[d.exporter.eq(s),'flow_kt'].sum()))

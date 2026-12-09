@@ -1,14 +1,22 @@
-file,data_class,n_rows,n_columns,n_countries,n_exporters,n_importers,first_year,last_year,sha256
-data/baci/baci_hs7204_annual_2000_2024.csv,observed_BACI_full_annual_2000_2024,74580,6,,230,229,2000,2024,9507678e33ac82afffbf8ae0422f82a3d1c3a4ba7f7e54e8e4df77c77971ce81
-data/baci/baci_hs7204_mean_2020_2024.csv,historical_BACI_frozen_5year_model_prior,5050,7,,218,207,2020,2024,621f35d84a4ea2fb7f879cdff99a920705856da556ef1af024634b36039598ac
-data/baci/baci_hs7204_observed_snapshots.csv,observed_BACI_subset_exact_snapshots,4963,6,,214,191,2000,2024,20eab2198e0520862b3cc61c178f72f2e6120936081c9b93f8a0c7d962a62db3
-data/baci/baci_hs7204_validation_subset_2020_2024.csv,historical_BACI_frozen_validation_subset,10183,6,,207,191,2020,2024,dd5fb50164e7f0a4224149d1d8f3c831af2d412addeb948d950b2fbf20bff512
-data/country_metadata.csv,coverage_metadata,238,7,238,,,,,8cc4f9fdcbd053f2579096ff6d48c2d068eba9efc98b9a0f34f3c0572f40d538
-data/examples/synthetic_model_input.csv,synthetic_example,140,5,2,,,1955,2024,60909ad7be4b6347c28f1d17be4229565aba5b29372d0da132d54820403fab0e
-data/gem/gem_country_route_capacity_2000_2030.csv,GEM_capacity,2916,6,97,,,2000,2030,ad64b9befb7686e6410f9541a4c31dd9a3f283e0b72e96c876c4c6f7aeebfa20
-data/model/country_scrap_forecasts_2025_2035.csv,study_model_output,341,8,31,,,2025,2035,ae435584f9254393aee4168333d7d7179be0baff7f8fd25be961cecdab4ae01c
-data/model/country_validation_wape.csv,study_model_output,31,8,31,,,,,47302b3deef90a1e91dc8e89dd3e1907026e0ba0467e7a8f98173232eea79235
-data/model/forecast_bilateral_trade_2025_2035.csv,study_model_output,55550,10,,218,207,2025,2035,018391a732653b0d4a728d7c89c97de213ae7352b9caad32490a27105841bbcb
-data/model/scrap_kernel_components.csv,study_model_output,36,6,28,,,,,b986d346093915df99fb53b1b97252689b68d85b77d4bccd4ddcdfa36ee07cd9
-data/model/scrap_release_curves.csv,study_model_output,1116,4,31,,,,,b48d56aaabbd1feda27aac07f483e70d8b0eded8643856b2e1dd925bcafab54b
-data/model/scrap_response_parameters.csv,study_model_output,31,10,31,,,,,5fadb2ee333bcfa3ea010d66143b345eaeb8c24d8e283d167175a5fca8dbc744
+file,data_class,n_rows,n_columns,n_countries,n_exporters,n_importers,first_year,last_year,sha256,source
+data/baci/baci_hs7204_annual_2000_2024.csv,observed_BACI_full_annual_2000_2024,74580,6,,230.0,229.0,2000.0,2024.0,9507678e33ac82afffbf8ae0422f82a3d1c3a4ba7f7e54e8e4df77c77971ce81,Unchanged 2026-11-25 public annual BACI extract
+data/baci/baci_hs7204_mean_2020_2024.csv,historical_BACI_final_5year_model_prior,5248,7,,220.0,212.0,2020.0,2024.0,1125a00f1f3fca9742acd1c9ff669c2a77f2d1a4e33a342871b1357c90199b96,V157 / 45_BACI_HS7204_recent_prior.csv; verified against public annual data
+data/baci/baci_hs7204_observed_snapshots.csv,observed_BACI_subset_exact_snapshots,4963,6,,214.0,191.0,2000.0,2024.0,20eab2198e0520862b3cc61c178f72f2e6120936081c9b93f8a0c7d962a62db3,Unchanged 2026-11-25 snapshot subsets
+data/baci/baci_hs7204_validation_subset_2020_2024.csv,observed_BACI_final_validation_support_subset,11296,6,,209.0,199.0,2020.0,2024.0,f7bc96ce9b396fd258340c3dc69230a4947a148b3cc000efb7d68f5f4ed0093f,Public annual BACI extract; alias harmonized; all edges touching 31 modeled countries in 2020–2024
+data/country_metadata.csv,coverage_metadata,238,7,238.0,,,,,05c548d3d479c9066d573819c24a708f54e7d0298294fe94af3c44dffde71017,Coverage flags recomputed from final data tables and harmonized country labels
+data/examples/synthetic_model_input.csv,synthetic_example,140,5,2.0,,,1955.0,2024.0,60909ad7be4b6347c28f1d17be4229565aba5b29372d0da132d54820403fab0e,Unchanged invented example
+data/gem/gem_country_route_capacity_2000_2035.csv,GEM_capacity,3336,6,97.0,,,2000.0,2035.0,2338d018cef05220e0d73103718da837749b60b7df8c380c936a349121748d62,V157 / QA_capacity_panel_used_GEM2026.csv (only GEM route capacities and their sum)
+data/model/country_scrap_forecasts_2025_2035.csv,study_model_output,341,11,31.0,,,2025.0,2035.0,7592dfbe73f13cf61f4df04f5f1e8f406e890b97c03c3afec5095eca57e0bc37,V157 / 22_future_scrap_generation_and_gap_2025_2035.csv (allowlisted columns)
+data/model/country_validation_wape.csv,study_model_output,31,8,31.0,,,,,c97da7ed7a08b16cdaad24c7643f1cb3586bd670a7a7b2a745bd30df2f3f5e22,V157 / 43_rolling_origin_validation_by_country.csv (allowlisted columns)
+data/model/forecast_bilateral_trade_2025_2035.csv,study_model_output,57728,12,,220.0,212.0,2025.0,2035.0,58467bff2f7623a7deb6116d131e9fd492d3d8fdae3d14d29c01dd5585201d7c,V185 / QA_retained_country_KL_flows.csv (agrees with V157; excludes standalone copper proxies)
+data/model/national_trade_consistency_2020_2024.csv,study_model_output,155,7,31.0,,,2020.0,2024.0,2ad66ec30ed59e7d339ac4412a011a17ee37661d31d9976d92a5a1c78692737a,V157 / 46_gap_vs_BACI_trade_validation_2020_2024.csv (predicted gaps and observed BACI fields only)
+data/model/pooled_validation_wape.csv,study_model_output,6,6,,,,,,df8559372983d4ad90a45c365906e204be69aed1df8a76c26f586f7d2e3ee070,V157 / QA_hybrid_validation_summary.csv (direct metrics only)
+data/model/recovery_counterfactual_2035.csv,study_model_output,14,12,14.0,,,2035.0,2035.0,069775f9d9ab0e47947197f42dc9046d166fb97631b8d5661ca476848c2de7b2,V185 / derived_recovery_uplift_2035.csv (allowlisted outputs)
+data/model/regional_forecasts_2025_2035.csv,study_model_output,55,7,,,,2025.0,2035.0,63feb8e2520e2c3bcaeac4ffa02bc77af2432e2007ea706ddd935ebbd653305c,V185 / Fig3_projected_regional_QA.csv
+data/model/rolling_validation_wape.csv,study_model_output,93,9,31.0,,,,,439cc625cfaca4365c761a87db5e869e69c8612a097ea32d986333548f14fe4c,V157 / 42_rolling_origin_validation_by_fold.csv
+data/model/scrap_kernel_components.csv,study_model_output,37,6,28.0,,,,,1c73a02e0c45ec7ff453939656f59ee3d59362fa7b2720ede6bb6498b16f3ab1,V157 / 18_final_kernel_components.csv
+data/model/scrap_release_curves.csv,study_model_output,1116,4,31.0,,,,,97b61f3f488933ca869f89c0da28b076f789367560dce3808c599b7fc34f3add,V157 / 19_final_effective_release_curves.csv
+data/model/scrap_requirement_coefficients.csv,study_model_output,1,3,,,,,,ddb62dcbff9a2e8722db4153a3c377d854314c34547fe9255a2ef03fd1f32e0a,V157 / 26_scrap_use_requirement_model.json (fitted coefficients only)
+data/model/scrap_response_parameters.csv,study_model_output,31,10,31.0,,,,,c2fee0e5387cd27947735c6af2017efd08a67e5f53b430f3d6fe4c7b8037c64e,V157 / 17_final_full_history_scrap_refit.csv
+data/model/trade_allocation_diagnostics.csv,study_model_output,11,10,,,,2025.0,2035.0,e8e3f14428e6743c404c7ea8cbefa8d1ec796d3358a09979392a58268f5f7330,V185 / QA_retained_country_KL_diagnostics.csv (allowlisted diagnostics)
+data/model/tsu_extrapolation_parameters.csv,study_model_output,124,11,31.0,,,2009.0,2024.0,d90ee71555b658fc5f3a9770834273df399eab8f7559e73bb25be81af26b0923,V157 / QA_TSU_extrapolation_coefficients.csv (allowlisted parameters)

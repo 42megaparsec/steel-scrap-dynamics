@@ -11,7 +11,7 @@ ROOT=Path(__file__).resolve().parents[1]
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--output',type=Path,default=ROOT/'figures/verification/country_validation_wape.png')
+    p.add_argument('--output',type=Path,default=ROOT/'outputs/verification/country_validation_wape.png')
     a=p.parse_args()
     d=pd.read_csv(ROOT/'data/model/country_validation_wape.csv')
     x=d.final_2020_2024_conditional_scrap_wape*100

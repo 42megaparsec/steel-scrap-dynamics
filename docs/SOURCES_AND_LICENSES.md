@@ -15,11 +15,10 @@ repository-wide grant of rights over externally supplied datasets.
   convert tonnes to thousand tonnes, standardize selected exporter/importer
   names, aggregate duplicates by directed country pair. Release complete annual
   positive-flow observations for 2000–2024. The 2000 and 2024 snapshots are
-  retained as exact copies for backward compatibility; the separately frozen
-  2020–2024 five-year mean was used by the original model and differs from
-  the newly provided full annual source extract. The older validation-support
-  subset is not exhaustive and contains some nonidentical values; see
-  `BACI_RECONCILIATION.md`.
+  retained as exact copies for backward compatibility. The 2020–2024 model
+  prior matches the annual extract after harmonizing Czechia to Czech Republic.
+  The validation-support subset contains all observed positive edges involving
+  any of the 31 modeled countries in 2020–2024; see `BACI_RECONCILIATION.md`.
 - **Version limitation:** original BACI release version and HS revision for the
   supplied historical processed pickles were not recorded in their contents.
   The current CEPII portal release should **not** be presented as the exact
@@ -38,18 +37,18 @@ repository-wide grant of rights over externally supplied datasets.
 - GEM's terms: <https://globalenergymonitor.org/creative-commons-license/>
 - Transformation: the project processed a GEM unit-level workbook into
   country-year route capacity; this public table retains only EAF/BOF capacities
-  and their total from the prepared capacity panel, and excludes any
+  and their sum from the final prepared capacity panel (EAF includes IF; BOF includes OHF), and excludes any
   Worldsteel-linked production/use/model-input columns in that panel.
-- Units: kt/year, with scenario years through 2030 reflecting reported
+- Units: kt/year, with scenario years through 2035 reflecting reported
   planned/scheduled capacity rather than observed future output.
 - Attribution: GIST, Global Energy Monitor, June 2026 (V1), adapted/aggregated by
   the study authors; source link and CC BY 4.0 licence above; no GEM endorsement.
 
-## 3. Original calculated model outputs
+## 3. Original calculated model outputs and research scripts
 
 The national scrap forecasts, future trade scenarios, response kernels,
 calibration parameters and validation error metrics are original analytical
-outputs from the study's V150 forecasting workflow. They are not direct
+outputs from the study's V157 forecasting workflow. They are not direct
 reproductions of worldsteel yearbook input tables. Their publication does not
 grant any rights over the underlying third-party inputs.
 
@@ -62,8 +61,7 @@ the public forecast tables **omit** historical steel-yearbook observations,
 2024 observed scrap quantities, and anchored crude-steel/TSU future predictor
 trajectories. The projected *scrap* generation/use/gaps remain model outputs,
 not empirical observations and not all independently capacity-validated.
-Country-specific Cu concentration anchors transcribed from a third-party
-supplement are also **not** bundled.
+The original research scripts contain nine cited copper proxy values used in the manuscript (Panasiuk et al., 2022, Supporting Information Table S2). No third-party supplement or independent source table is bundled; copper proxies are omitted from the public bilateral flow CSV.
 
 ## 4. Data intentionally not redistributed
 

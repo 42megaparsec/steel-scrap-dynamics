@@ -16,12 +16,7 @@
 - Country names are harmonized labels, not ISO identifiers. Label
   harmonization can differ from older frozen model-input tables.
 
-The published paper's `baci_hs7204_mean_2020_2024.csv` is kept **separately**.
-It represents the historical prior used in the original model, and is not
-numerically identical to a mean freshly calculated from this new full annual
-extract. The `baci_hs7204_validation_subset_2020_2024.csv` likewise represents
-historical model-validation support and is **not** the canonical annual panel.
-The differences are quantified in [`BACI_RECONCILIATION.md`](BACI_RECONCILIATION.md).
+The final model prior `baci_hs7204_mean_2020_2024.csv` is kept separately from annual observations. It matches the five-year mean after harmonizing Czechia to Czech Republic. The validation-support subset contains all positive edges involving at least one of the 31 modeled countries in 2020–2024, not the whole annual network. See [reconciliation](BACI_RECONCILIATION.md).
 
 To independently regenerate the annual extract **from trusted local input
 pickles**, run:

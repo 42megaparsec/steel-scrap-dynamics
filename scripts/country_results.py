@@ -22,6 +22,8 @@ TABLES = {
     'model_parameters': ('scrap_response_parameters.csv', None),
     'kernel_components': ('scrap_kernel_components.csv', 'effective_mode'),
     'validation': ('country_validation_wape.csv', None),
+    'rolling_validation': ('rolling_validation_wape.csv', 'fold'),
+    'tsu_extrapolation': ('tsu_extrapolation_parameters.csv', 'as_of_year'),
 }
 
 def resolve_country(requested: str, valid_names: list[str]) -> str:
@@ -41,7 +43,7 @@ def export_country(country: str, out_dir: Path, plot=True):
     for label,(fname,order) in TABLES.items():
         frame = pd.read_csv(DATA/fname)
         frame = frame.loc[frame.country.eq(country)].copy()
-        if frame.empty:
+        if frame.empty and not (label == 'kernel_components' and int(params.loc[params.country.eq(country), 'final_refit_effective_K'].iloc[0]) == 0):
             raise RuntimeError(f'{fname} lacks records for {country}')
         if order is not None:
             frame=frame.sort_values(order)
@@ -62,9 +64,12 @@ def export_country(country: str, out_dir: Path, plot=True):
         ax.set(xlabel='Forecast year',ylabel='Mt/year')
         ax.grid(axis='y',alpha=.2)
         ax.legend(frameon=False)
-        ax.set_title(f'{country}: published conditional 2025–2035 forecast',loc='left',fontsize=11)
+        scope = 'retained' if str(v.validated_20pct).lower() == 'true' else 'outside retained domain'
+        ax.set_title(f'{country}: 2025–2035 conditional scenario ({scope})',loc='left',fontsize=11)
         ay.bar(k.lag,k.effective_release_weight,width=.8,label='Effective delayed-response weight',color='#3c789b')
         ay.set(xlabel='Delay (years)',ylabel='Kernel weight (fraction)',xlim=(-.5,35.5))
+        if float(p.beta_sum) == 0:
+            ay.text(.5,.5,'Production-only model; no delayed modes',transform=ay.transAxes,ha='center')
         ay.grid(axis='y',alpha=.2)
         ay.set_title(f'Fitted response: alpha={p.alpha_production:.3f}, beta={p.beta_sum:.3f}; '
                      f'final-OOS E2E WAPE={v.final_2020_2024_end_to_end_scrap_wape:.1%}',loc='left',fontsize=9)

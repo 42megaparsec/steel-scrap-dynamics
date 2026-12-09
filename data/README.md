@@ -1,24 +1,9 @@
 # Public data layout
 
-- `baci/`: complete 2000–2024 annual HS7204 bilateral observations; historical model five-year prior is separately frozen and may differ from a fresh mean (see `docs/BACI_RECONCILIATION.md`).
-- `gem/`: source-licensed GEM-based annual capacity trajectories for steelmaking routes.
-- `model/`: new fitted parameters, error summaries, and conditional future scenarios;
-  these are **not Worldsteel observations**.
-- `examples/`: deliberately synthetic Q/TSU inputs for demonstrating the fixed-model convolution.
-- `country_metadata.csv`: harmonized country names and data-coverage indicators.
+- `baci/`: observed annual HS7204 network, exact historical snapshots, final five-year model prior, and observed subset for national trade comparisons. See [reconciliation](../docs/BACI_RECONCILIATION.md).
+- `gem/`: GEM-derived capacities through 2035; electric group includes IF and BOF group includes OHF. Missing historical values remain blank.
+- `model/`: V157 fitted parameters, final anchored forecasts, V185 regional and recovery outputs, validation and conditional trade allocation. These are study outputs, not Worldsteel observations. All 31 country scenarios are retained for transparency; only 26 meet both 20% thresholds and enter the primary projections and trade constraints.
+- `examples/`: invented Q/TSU input series for a fixed-response demonstration.
+- `country_metadata.csv`: harmonized names and data coverage, including the 26-country retained flag.
 
-**Use `baci_hs7204_annual_2000_2024.csv` for longitudinal studies.** Do not merge the frozen 2020–2024 trade mean into an annual panel as if it were a 2024 observation.
-The 2020–2024 validation edge subset is not the full annual BACI network.
-Projection volumes are scenarios, not measured shipments.
-
-The complete upstream historical country-year production, ASU, TSU, pig-iron, DRI,
-WFO casting and scrap material-balance tables are withheld because the author
-has not obtained affirmative redistribution permission from the relevant providers.
-Only original source-licensed inputs, own model coefficients and validation results,
-and limited new forecasts are released here.
-
-To extract country-specific fitted forecasts, kernel curves and metrics as CSV, use
-`scripts/country_results.py --country Germany`. To plot all observed BACI years, run
-`scripts/plot_trade_trends.py --country Germany` or select any year with
-`scripts/plot_trade_network.py --year 2015`. To regenerate BACI annual data
-from your own trusted pickles, see `docs/BACI_ANNUAL_DATA.md`.
+All national historical Worldsteel and WFO source and reconstructed account series, observed anchors, and upstream Q/TSU predictor trajectories remain withheld. The public model tables deliberately exclude historical observations even when a private result table contains them. The 2020–2024 mean network is not an annual observation. Country and territory names are harmonized labels, not ISO identifiers. See [data dictionary](../docs/DATA_DICTIONARY.csv) and [source licences](../docs/SOURCES_AND_LICENSES.md).

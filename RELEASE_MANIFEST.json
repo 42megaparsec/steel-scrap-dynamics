@@ -1,8 +1,17 @@
 {
   "project": "steel-scrap-dynamics-open-research",
-  "release_date": "2026-11-25",
-  "schema_version": "1.2",
+  "release_date": "2026-12-09",
+  "schema_version": "2.0",
   "release_status": "public-source-licensed-data-plus-study-model-outputs",
+  "model_version": "V157",
+  "figure_version": "V185",
+  "model_fit_through_year": 2024,
+  "forecast_years": [
+    2025,
+    2035
+  ],
+  "modeled_countries": 31,
+  "retained_countries": 26,
   "licence_scope": {
     "code": "MIT (LICENSE-CODE)",
     "original_model_outputs": "CC BY 4.0 to extent of contributors rights (LICENSE-RESULTS)",
@@ -11,15 +20,22 @@
     "worldsteel": "no redistributed historical annual national statistics",
     "WFO": "no redistributed historical casting tables"
   },
+  "source_code": {
+    "scrap_model_fresh17.py": {
+      "path": "research_code/scrap_model_fresh17.py",
+      "sha256": "1fa331cd11c8b2eee72dde7c68084c2c120460d4228f9c754f8bc061fc157af9"
+    },
+    "scrap_paper_total24.py": {
+      "path": "research_code/scrap_paper_total24.py",
+      "sha256": "4aa57b3353401741c209a3ee468a3da5803d460b88c20ff24cb12ef6d3837aa8"
+    }
+  },
   "important_limitations": [
-    "The full observed 2000-2024 BACI HS7204 annual panel is included; the older 2000 and 2024 snapshots are exact duplicate subsets.",
-    "The frozen 2020-2024 model trade prior and validation subset differ from the newly provided complete annual BACI observations; see docs/BACI_RECONCILIATION.md.",
-    "The 2020-2024 mean BACI trade prior is not an annual observation.",
-    "2020-2024 BACI annual validation-support sample is non-exhaustive.",
-    "National historic Worldsteel ASU/TSU/production and scrap tables are intentionally withheld.",
-    "Future forecasts and trade projections are conditional model outputs, not observations.",
-    "Processed original BACI input release and HS nomenclature cannot be verified from supplied pickles.",
-    "GEM capacity panel includes missing observations and 2025-2030 scheduled capacity."
+    "The 26 retained countries are selected using final 2020–2024 direct conditional and E2E WAPE; forecasts for five excluded countries are diagnostic.",
+    "Annual BACI records and snapshots are unchanged from the previous release. The final model prior matches the annual mean after Czechia harmonization. Original source release vintage and HS revision remain unverified.",
+    "GEM route capacity is not output and contains missing observations; future dates are planned. Historical validation uses retrospective capacity trajectories.",
+    "Historical national Worldsteel and WFO data, observed generation anchors and upstream predictor paths remain withheld. The public repository cannot independently reproduce all empirical fitting or manuscript figures without the matching lawful private inputs.",
+    "Future scenarios and trade allocations are model outputs; TSU sensitivity is not a statistical confidence interval."
   ],
   "files": [
     {
@@ -27,48 +43,52 @@
       "data_class": "observed_BACI_full_annual_2000_2024",
       "n_rows": 74580,
       "n_columns": 6,
-      "n_countries": "",
+      "n_countries": null,
       "n_exporters": 230,
       "n_importers": 229,
       "first_year": 2000,
       "last_year": 2024,
-      "sha256": "9507678e33ac82afffbf8ae0422f82a3d1c3a4ba7f7e54e8e4df77c77971ce81"
+      "sha256": "9507678e33ac82afffbf8ae0422f82a3d1c3a4ba7f7e54e8e4df77c77971ce81",
+      "source": "Unchanged 2026-11-25 public annual BACI extract"
     },
     {
       "file": "data/baci/baci_hs7204_mean_2020_2024.csv",
-      "data_class": "historical_BACI_frozen_5year_model_prior",
-      "n_rows": 5050,
+      "data_class": "historical_BACI_final_5year_model_prior",
+      "n_rows": 5248,
       "n_columns": 7,
-      "n_countries": "",
-      "n_exporters": 218,
-      "n_importers": 207,
+      "n_countries": null,
+      "n_exporters": 220,
+      "n_importers": 212,
       "first_year": 2020,
       "last_year": 2024,
-      "sha256": "621f35d84a4ea2fb7f879cdff99a920705856da556ef1af024634b36039598ac"
+      "sha256": "1125a00f1f3fca9742acd1c9ff669c2a77f2d1a4e33a342871b1357c90199b96",
+      "source": "V157 / 45_BACI_HS7204_recent_prior.csv; verified against public annual data"
     },
     {
       "file": "data/baci/baci_hs7204_observed_snapshots.csv",
       "data_class": "observed_BACI_subset_exact_snapshots",
       "n_rows": 4963,
       "n_columns": 6,
-      "n_countries": "",
+      "n_countries": null,
       "n_exporters": 214,
       "n_importers": 191,
       "first_year": 2000,
       "last_year": 2024,
-      "sha256": "20eab2198e0520862b3cc61c178f72f2e6120936081c9b93f8a0c7d962a62db3"
+      "sha256": "20eab2198e0520862b3cc61c178f72f2e6120936081c9b93f8a0c7d962a62db3",
+      "source": "Unchanged 2026-11-25 snapshot subsets"
     },
     {
       "file": "data/baci/baci_hs7204_validation_subset_2020_2024.csv",
-      "data_class": "historical_BACI_frozen_validation_subset",
-      "n_rows": 10183,
+      "data_class": "observed_BACI_final_validation_support_subset",
+      "n_rows": 11296,
       "n_columns": 6,
-      "n_countries": "",
-      "n_exporters": 207,
-      "n_importers": 191,
+      "n_countries": null,
+      "n_exporters": 209,
+      "n_importers": 199,
       "first_year": 2020,
       "last_year": 2024,
-      "sha256": "dd5fb50164e7f0a4224149d1d8f3c831af2d412addeb948d950b2fbf20bff512"
+      "sha256": "f7bc96ce9b396fd258340c3dc69230a4947a148b3cc000efb7d68f5f4ed0093f",
+      "source": "Public annual BACI extract; alias harmonized; all edges touching 31 modeled countries in 2020–2024"
     },
     {
       "file": "data/country_metadata.csv",
@@ -76,11 +96,12 @@
       "n_rows": 238,
       "n_columns": 7,
       "n_countries": 238,
-      "n_exporters": "",
-      "n_importers": "",
-      "first_year": "",
-      "last_year": "",
-      "sha256": "8cc4f9fdcbd053f2579096ff6d48c2d068eba9efc98b9a0f34f3c0572f40d538"
+      "n_exporters": null,
+      "n_importers": null,
+      "first_year": null,
+      "last_year": null,
+      "sha256": "05c548d3d479c9066d573819c24a708f54e7d0298294fe94af3c44dffde71017",
+      "source": "Coverage flags recomputed from final data tables and harmonized country labels"
     },
     {
       "file": "data/examples/synthetic_model_input.csv",
@@ -88,35 +109,38 @@
       "n_rows": 140,
       "n_columns": 5,
       "n_countries": 2,
-      "n_exporters": "",
-      "n_importers": "",
+      "n_exporters": null,
+      "n_importers": null,
       "first_year": 1955,
       "last_year": 2024,
-      "sha256": "60909ad7be4b6347c28f1d17be4229565aba5b29372d0da132d54820403fab0e"
+      "sha256": "60909ad7be4b6347c28f1d17be4229565aba5b29372d0da132d54820403fab0e",
+      "source": "Unchanged invented example"
     },
     {
-      "file": "data/gem/gem_country_route_capacity_2000_2030.csv",
+      "file": "data/gem/gem_country_route_capacity_2000_2035.csv",
       "data_class": "GEM_capacity",
-      "n_rows": 2916,
+      "n_rows": 3336,
       "n_columns": 6,
       "n_countries": 97,
-      "n_exporters": "",
-      "n_importers": "",
+      "n_exporters": null,
+      "n_importers": null,
       "first_year": 2000,
-      "last_year": 2030,
-      "sha256": "ad64b9befb7686e6410f9541a4c31dd9a3f283e0b72e96c876c4c6f7aeebfa20"
+      "last_year": 2035,
+      "sha256": "2338d018cef05220e0d73103718da837749b60b7df8c380c936a349121748d62",
+      "source": "V157 / QA_capacity_panel_used_GEM2026.csv (only GEM route capacities and their sum)"
     },
     {
       "file": "data/model/country_scrap_forecasts_2025_2035.csv",
       "data_class": "study_model_output",
       "n_rows": 341,
-      "n_columns": 8,
+      "n_columns": 11,
       "n_countries": 31,
-      "n_exporters": "",
-      "n_importers": "",
+      "n_exporters": null,
+      "n_importers": null,
       "first_year": 2025,
       "last_year": 2035,
-      "sha256": "ae435584f9254393aee4168333d7d7179be0baff7f8fd25be961cecdab4ae01c"
+      "sha256": "7592dfbe73f13cf61f4df04f5f1e8f406e890b97c03c3afec5095eca57e0bc37",
+      "source": "V157 / 22_future_scrap_generation_and_gap_2025_2035.csv (allowlisted columns)"
     },
     {
       "file": "data/model/country_validation_wape.csv",
@@ -124,35 +148,103 @@
       "n_rows": 31,
       "n_columns": 8,
       "n_countries": 31,
-      "n_exporters": "",
-      "n_importers": "",
-      "first_year": "",
-      "last_year": "",
-      "sha256": "47302b3deef90a1e91dc8e89dd3e1907026e0ba0467e7a8f98173232eea79235"
+      "n_exporters": null,
+      "n_importers": null,
+      "first_year": null,
+      "last_year": null,
+      "sha256": "c97da7ed7a08b16cdaad24c7643f1cb3586bd670a7a7b2a745bd30df2f3f5e22",
+      "source": "V157 / 43_rolling_origin_validation_by_country.csv (allowlisted columns)"
     },
     {
       "file": "data/model/forecast_bilateral_trade_2025_2035.csv",
       "data_class": "study_model_output",
-      "n_rows": 55550,
-      "n_columns": 10,
-      "n_countries": "",
-      "n_exporters": 218,
-      "n_importers": 207,
+      "n_rows": 57728,
+      "n_columns": 12,
+      "n_countries": null,
+      "n_exporters": 220,
+      "n_importers": 212,
       "first_year": 2025,
       "last_year": 2035,
-      "sha256": "018391a732653b0d4a728d7c89c97de213ae7352b9caad32490a27105841bbcb"
+      "sha256": "58467bff2f7623a7deb6116d131e9fd492d3d8fdae3d14d29c01dd5585201d7c",
+      "source": "V185 / QA_retained_country_KL_flows.csv (agrees with V157; excludes standalone copper proxies)"
+    },
+    {
+      "file": "data/model/national_trade_consistency_2020_2024.csv",
+      "data_class": "study_model_output",
+      "n_rows": 155,
+      "n_columns": 7,
+      "n_countries": 31,
+      "n_exporters": null,
+      "n_importers": null,
+      "first_year": 2020,
+      "last_year": 2024,
+      "sha256": "2ad66ec30ed59e7d339ac4412a011a17ee37661d31d9976d92a5a1c78692737a",
+      "source": "V157 / 46_gap_vs_BACI_trade_validation_2020_2024.csv (predicted gaps and observed BACI fields only)"
+    },
+    {
+      "file": "data/model/pooled_validation_wape.csv",
+      "data_class": "study_model_output",
+      "n_rows": 6,
+      "n_columns": 6,
+      "n_countries": null,
+      "n_exporters": null,
+      "n_importers": null,
+      "first_year": null,
+      "last_year": null,
+      "sha256": "df8559372983d4ad90a45c365906e204be69aed1df8a76c26f586f7d2e3ee070",
+      "source": "V157 / QA_hybrid_validation_summary.csv (direct metrics only)"
+    },
+    {
+      "file": "data/model/recovery_counterfactual_2035.csv",
+      "data_class": "study_model_output",
+      "n_rows": 14,
+      "n_columns": 12,
+      "n_countries": 14,
+      "n_exporters": null,
+      "n_importers": null,
+      "first_year": 2035,
+      "last_year": 2035,
+      "sha256": "069775f9d9ab0e47947197f42dc9046d166fb97631b8d5661ca476848c2de7b2",
+      "source": "V185 / derived_recovery_uplift_2035.csv (allowlisted outputs)"
+    },
+    {
+      "file": "data/model/regional_forecasts_2025_2035.csv",
+      "data_class": "study_model_output",
+      "n_rows": 55,
+      "n_columns": 7,
+      "n_countries": null,
+      "n_exporters": null,
+      "n_importers": null,
+      "first_year": 2025,
+      "last_year": 2035,
+      "sha256": "63feb8e2520e2c3bcaeac4ffa02bc77af2432e2007ea706ddd935ebbd653305c",
+      "source": "V185 / Fig3_projected_regional_QA.csv"
+    },
+    {
+      "file": "data/model/rolling_validation_wape.csv",
+      "data_class": "study_model_output",
+      "n_rows": 93,
+      "n_columns": 9,
+      "n_countries": 31,
+      "n_exporters": null,
+      "n_importers": null,
+      "first_year": null,
+      "last_year": null,
+      "sha256": "439cc625cfaca4365c761a87db5e869e69c8612a097ea32d986333548f14fe4c",
+      "source": "V157 / 42_rolling_origin_validation_by_fold.csv"
     },
     {
       "file": "data/model/scrap_kernel_components.csv",
       "data_class": "study_model_output",
-      "n_rows": 36,
+      "n_rows": 37,
       "n_columns": 6,
       "n_countries": 28,
-      "n_exporters": "",
-      "n_importers": "",
-      "first_year": "",
-      "last_year": "",
-      "sha256": "b986d346093915df99fb53b1b97252689b68d85b77d4bccd4ddcdfa36ee07cd9"
+      "n_exporters": null,
+      "n_importers": null,
+      "first_year": null,
+      "last_year": null,
+      "sha256": "1c73a02e0c45ec7ff453939656f59ee3d59362fa7b2720ede6bb6498b16f3ab1",
+      "source": "V157 / 18_final_kernel_components.csv"
     },
     {
       "file": "data/model/scrap_release_curves.csv",
@@ -160,11 +252,25 @@
       "n_rows": 1116,
       "n_columns": 4,
       "n_countries": 31,
-      "n_exporters": "",
-      "n_importers": "",
-      "first_year": "",
-      "last_year": "",
-      "sha256": "b48d56aaabbd1feda27aac07f483e70d8b0eded8643856b2e1dd925bcafab54b"
+      "n_exporters": null,
+      "n_importers": null,
+      "first_year": null,
+      "last_year": null,
+      "sha256": "97b61f3f488933ca869f89c0da28b076f789367560dce3808c599b7fc34f3add",
+      "source": "V157 / 19_final_effective_release_curves.csv"
+    },
+    {
+      "file": "data/model/scrap_requirement_coefficients.csv",
+      "data_class": "study_model_output",
+      "n_rows": 1,
+      "n_columns": 3,
+      "n_countries": null,
+      "n_exporters": null,
+      "n_importers": null,
+      "first_year": null,
+      "last_year": null,
+      "sha256": "ddb62dcbff9a2e8722db4153a3c377d854314c34547fe9255a2ef03fd1f32e0a",
+      "source": "V157 / 26_scrap_use_requirement_model.json (fitted coefficients only)"
     },
     {
       "file": "data/model/scrap_response_parameters.csv",
@@ -172,22 +278,48 @@
       "n_rows": 31,
       "n_columns": 10,
       "n_countries": 31,
-      "n_exporters": "",
-      "n_importers": "",
-      "first_year": "",
-      "last_year": "",
-      "sha256": "5fadb2ee333bcfa3ea010d66143b345eaeb8c24d8e283d167175a5fca8dbc744"
+      "n_exporters": null,
+      "n_importers": null,
+      "first_year": null,
+      "last_year": null,
+      "sha256": "c2fee0e5387cd27947735c6af2017efd08a67e5f53b430f3d6fe4c7b8037c64e",
+      "source": "V157 / 17_final_full_history_scrap_refit.csv"
+    },
+    {
+      "file": "data/model/trade_allocation_diagnostics.csv",
+      "data_class": "study_model_output",
+      "n_rows": 11,
+      "n_columns": 10,
+      "n_countries": null,
+      "n_exporters": null,
+      "n_importers": null,
+      "first_year": 2025,
+      "last_year": 2035,
+      "sha256": "e8e3f14428e6743c404c7ea8cbefa8d1ec796d3358a09979392a58268f5f7330",
+      "source": "V185 / QA_retained_country_KL_diagnostics.csv (allowlisted diagnostics)"
+    },
+    {
+      "file": "data/model/tsu_extrapolation_parameters.csv",
+      "data_class": "study_model_output",
+      "n_rows": 124,
+      "n_columns": 11,
+      "n_countries": 31,
+      "n_exporters": null,
+      "n_importers": null,
+      "first_year": 2009,
+      "last_year": 2024,
+      "sha256": "d90ee71555b658fc5f3a9770834273df399eab8f7559e73bb25be81af26b0923",
+      "source": "V157 / QA_TSU_extrapolation_coefficients.csv (allowlisted parameters)"
     }
-  ],
-  "added_tools": [
-    "scripts/country_results.py",
-    "scripts/build_baci_annual.py",
-    "docs/BACI_ANNUAL_DATA.md"
   ],
   "annual_BACI": {
     "records": 74580,
     "years": 25,
     "file": "data/baci/baci_hs7204_annual_2000_2024.csv",
     "uploaded_input_sha256": "92ae04553276bb14284becc44a442d7fc32b33fdae4124fd71911896a04bb744"
-  }
+  },
+  "obsolete_paths": [
+    "data/gem/gem_country_route_capacity_2000_2030.csv",
+    "figures/verification/validated24_forecast_summary.png"
+  ]
 }
